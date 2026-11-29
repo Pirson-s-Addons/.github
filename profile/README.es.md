@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 271.388 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
+<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 328.976 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
 
 <p align="center"><a href="README.md">English</a> · <b>Español</b></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-es.svg" width="100%" alt="Logros"/></p>
 
-<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="250.000 descargas: Alcanza 250.000 descargas en CurseForge. El favorito del público: WoW Translator: 78.866 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
+<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="300.000 descargas: Alcanza 300.000 descargas en CurseForge. El favorito del público: WoW Translator: 86.373 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
 
 <p align="center"><img src="assets/header-collection-es.svg" width="100%" alt="Colección de addons"/></p>
 
@@ -47,8 +47,8 @@
 <td width="50%" align="center"><img src="assets/row-er-es.svg" width="100%" alt="Emoji &amp; React: Emojis en el chat y los bocadillos, y una rueda de reacciones sobre tu personaje." title="Emojis en el chat y los bocadillos, y una rueda de reacciones sobre tu personaje."/><br/><a href="https://github.com/Pirson-s-Addons/EmojiReact"><img src="assets/link-code-es.svg" width="120" alt="Código: Emoji &amp; React"/></a> <a href="https://www.curseforge.com/wow/addons/emoji-react"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Emoji &amp; React"/></a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/row-tt-es.svg" width="100%" alt="Azeroth Tic-Tac-Toe: Juega al tres en raya contra otro jugador apostando oro, con ranking e historial." title="Juega al tres en raya contra otro jugador apostando oro, con ranking e historial."/><br/><a href="https://github.com/Pirson-s-Addons/AzerothTicTacToe"><img src="assets/link-code-es.svg" width="120" alt="Código: Azeroth Tic-Tac-Toe"/></a> <a href="https://www.curseforge.com/wow/addons/azeroth-tic-tac-toe"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Azeroth Tic-Tac-Toe"/></a></td>
 <td width="50%" align="center"><img src="assets/row-ai-es.svg" width="100%" alt="Azeroth AI: Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego." title="Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego."/><br/><a href="https://www.curseforge.com/wow/addons/azeroth-ai"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Azeroth AI"/></a></td>
+<td width="50%" align="center"><img src="assets/row-tt-es.svg" width="100%" alt="Azeroth Tic-Tac-Toe: Juega al tres en raya contra otro jugador apostando oro, con ranking e historial." title="Juega al tres en raya contra otro jugador apostando oro, con ranking e historial."/><br/><a href="https://github.com/Pirson-s-Addons/AzerothTicTacToe"><img src="assets/link-code-es.svg" width="120" alt="Código: Azeroth Tic-Tac-Toe"/></a> <a href="https://www.curseforge.com/wow/addons/azeroth-tic-tac-toe"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Azeroth Tic-Tac-Toe"/></a></td>
 </tr>
 </table>
 
@@ -87,7 +87,7 @@
 </tr>
 </table>
 
-<p align="center"><sub>Las cifras se actualizan cada lunes desde CurseForge. Última actualización: 2026-11-23.</sub></p>
+<p align="center"><sub>Las cifras se actualizan cada lunes desde CurseForge. Última actualización: 2026-11-29.</sub></p>
 
 <details>
 <summary><b>Código fuente en GitHub</b></summary>
@@ -104,14 +104,14 @@
 - [Map Fix Forever](https://github.com/Pirson-s-Addons/MapFixForever)
 - [Cursor Glow RGB](https://github.com/Pirson-s-Addons/Cursor-Glow-RGB)
 - [Prospect Helper](https://github.com/Pirson-s-Addons/ProspectHelper)
-- [Mill Helper](https://github.com/Pirson-s-Addons/MillHelper)
 - [Vendor Item Filter](https://github.com/Pirson-s-Addons/VendorItemFilter)
+- [Mill Helper](https://github.com/Pirson-s-Addons/MillHelper)
 - [Move Extra Action Button](https://github.com/Pirson-s-Addons/MoveExtraActionButton)
+- [Rotation Guide](https://github.com/Pirson-s-Addons/RotationGuide)
 - [Emoji & React](https://github.com/Pirson-s-Addons/EmojiReact)
 - [Leave Instance Group](https://github.com/Pirson-s-Addons/LeaveInstanceGroup)
-- [Rotation Guide](https://github.com/Pirson-s-Addons/RotationGuide)
-- [Loot-A-Rang Classic](https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic)
 - [Azeroth Tic-Tac-Toe](https://github.com/Pirson-s-Addons/AzerothTicTacToe)
+- [Loot-A-Rang Classic](https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic)
 - [Chocolate XP Bar](https://github.com/Pirson-s-Addons/ChocolateXPBar)
 - [Profession Reagents](https://github.com/Pirson-s-Addons/ProfessionReagents)
 

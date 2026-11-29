@@ -364,6 +364,34 @@
   "es": "Prospecta minerales en un clic para Joyería. Lista los minerales de tus bolsas."
  },
  {
+  "abbr": "vf",
+  "name": "Vendor Item Filter",
+  "repo": "VendorItemFilter",
+  "url": "https://www.curseforge.com/wow/addons/vendor-item-filter",
+  "color": "#1eff00",
+  "license": 0,
+  "clients": [
+   [
+    "WoW Forever",
+    "WoW Forever"
+   ],
+   [
+    "MoP Classic",
+    "MoP Classic"
+   ]
+  ],
+  "cat": [
+   "Utility",
+   "Utilidad"
+  ],
+  "one": [
+   "Filter vendor items by type and slot",
+   "Filtra objetos del vendedor por tipo"
+  ],
+  "en": "Filter vendor items by armor type, slot, weapon type, jewelry and more.",
+  "es": "Filtra los objetos del vendedor por armadura, ranura, tipo de arma, joyería y más."
+ },
+ {
   "abbr": "mh",
   "name": "Mill Helper",
   "repo": "MillHelper",
@@ -396,34 +424,6 @@
   "es": "Muele hierbas en un clic para Inscripción. Lista las hierbas de tus bolsas."
  },
  {
-  "abbr": "vf",
-  "name": "Vendor Item Filter",
-  "repo": "VendorItemFilter",
-  "url": "https://www.curseforge.com/wow/addons/vendor-item-filter",
-  "color": "#1eff00",
-  "license": 0,
-  "clients": [
-   [
-    "WoW Forever",
-    "WoW Forever"
-   ],
-   [
-    "MoP Classic",
-    "MoP Classic"
-   ]
-  ],
-  "cat": [
-   "Utility",
-   "Utilidad"
-  ],
-  "one": [
-   "Filter vendor items by type and slot",
-   "Filtra objetos del vendedor por tipo"
-  ],
-  "en": "Filter vendor items by armor type, slot, weapon type, jewelry and more.",
-  "es": "Filtra los objetos del vendedor por armadura, ranura, tipo de arma, joyería y más."
- },
- {
   "abbr": "ea",
   "name": "Move Extra Action Button",
   "repo": "MoveExtraActionButton",
@@ -450,6 +450,30 @@
   ],
   "en": "Move the Extra Action Button and the alternate power bar anywhere on screen.",
   "es": "Mueve el botón de acción extra y la barra de poder alternativo donde quieras."
+ },
+ {
+  "abbr": "rg",
+  "name": "Rotation Guide",
+  "repo": "RotationGuide",
+  "url": "https://www.curseforge.com/wow/addons/rotation-guide",
+  "color": "#1eff00",
+  "license": 0,
+  "clients": [
+   [
+    "WoW Forever",
+    "WoW Forever"
+   ]
+  ],
+  "cat": [
+   "Combat",
+   "Combate"
+  ],
+  "one": [
+   "Your class rotation, all 27 specs",
+   "La rotación de tu clase, 27 especializaciones"
+  ],
+  "en": "Your class rotation on WoW Forever, for all 27 specs.",
+  "es": "La rotación de tu clase en WoW Forever, para las 27 especializaciones."
  },
  {
   "abbr": "er",
@@ -500,12 +524,12 @@
   "es": "Añade la opción que falta para salir del grupo de instancia en tu retrato."
  },
  {
-  "abbr": "rg",
-  "name": "Rotation Guide",
-  "repo": "RotationGuide",
-  "url": "https://www.curseforge.com/wow/addons/rotation-guide",
+  "abbr": "ai",
+  "name": "Azeroth AI",
+  "repo": null,
+  "url": "https://www.curseforge.com/wow/addons/azeroth-ai",
   "color": "#1eff00",
-  "license": 0,
+  "license": 1,
   "clients": [
    [
     "WoW Forever",
@@ -513,39 +537,15 @@
    ]
   ],
   "cat": [
-   "Combat",
-   "Combate"
+   "Assistant",
+   "Asistente"
   ],
   "one": [
-   "Your class rotation, all 27 specs",
-   "La rotación de tu clase, 27 especializaciones"
+   "Ask an AI without leaving the game",
+   "Pregunta a una IA sin salir del juego"
   ],
-  "en": "Your class rotation on WoW Forever, for all 27 specs.",
-  "es": "La rotación de tu clase en WoW Forever, para las 27 especializaciones."
- },
- {
-  "abbr": "lr",
-  "name": "Loot-A-Rang Classic",
-  "repo": "Loot-A-Rang-Classic",
-  "url": "https://www.curseforge.com/wow/addons/loot-a-rang-classic",
-  "color": "#1eff00",
-  "license": 0,
-  "clients": [
-   [
-    "MoP Classic",
-    "MoP Classic"
-   ]
-  ],
-  "cat": [
-   "Quality of Life",
-   "Calidad de vida"
-  ],
-  "one": [
-   "Loot-A-Rang with a double right-click",
-   "Loot-A-Rang con doble clic derecho"
-  ],
-  "en": "Double right-click to use the Loot-A-Rang and loot from a distance. No bar slot.",
-  "es": "Doble clic derecho para usar el Loot-A-Rang y despojar a distancia. Sin ranura."
+  "en": "An in-game chatbot for WoW Forever: ask about the game without alt-tabbing.",
+  "es": "Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego."
  },
  {
   "abbr": "tt",
@@ -572,28 +572,28 @@
   "es": "Juega al tres en raya contra otro jugador apostando oro, con ranking e historial."
  },
  {
-  "abbr": "ai",
-  "name": "Azeroth AI",
-  "repo": null,
-  "url": "https://www.curseforge.com/wow/addons/azeroth-ai",
+  "abbr": "lr",
+  "name": "Loot-A-Rang Classic",
+  "repo": "Loot-A-Rang-Classic",
+  "url": "https://www.curseforge.com/wow/addons/loot-a-rang-classic",
   "color": "#1eff00",
-  "license": 1,
+  "license": 0,
   "clients": [
    [
-    "WoW Forever",
-    "WoW Forever"
+    "MoP Classic",
+    "MoP Classic"
    ]
   ],
   "cat": [
-   "Assistant",
-   "Asistente"
+   "Quality of Life",
+   "Calidad de vida"
   ],
   "one": [
-   "Ask an AI without leaving the game",
-   "Pregunta a una IA sin salir del juego"
+   "Loot-A-Rang with a double right-click",
+   "Loot-A-Rang con doble clic derecho"
   ],
-  "en": "An in-game chatbot for WoW Forever: ask about the game without alt-tabbing.",
-  "es": "Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego."
+  "en": "Double right-click to use the Loot-A-Rang and loot from a distance. No bar slot.",
+  "es": "Doble clic derecho para usar el Loot-A-Rang y despojar a distancia. Sin ranura."
  },
  {
   "abbr": "cx",

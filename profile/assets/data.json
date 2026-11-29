@@ -1,9 +1,9 @@
 {
   "addons": {
     "1308020": {
-      "downloads": 8695,
+      "downloads": 9961,
       "url": "https://www.curseforge.com/wow/addons/remove-questie",
-      "version": "1.15",
+      "version": "1.17",
       "clients": [
         "forever",
         "mop",
@@ -11,7 +11,7 @@
       ]
     },
     "1331866": {
-      "downloads": 191,
+      "downloads": 194,
       "url": "https://www.curseforge.com/wow/addons/loot-a-rang-classic",
       "version": "1.08",
       "clients": [
@@ -19,7 +19,7 @@
       ]
     },
     "1335779": {
-      "downloads": 1101,
+      "downloads": 1130,
       "url": "https://www.curseforge.com/wow/addons/prospect-helper",
       "version": "1.11",
       "clients": [
@@ -30,7 +30,7 @@
       ]
     },
     "1339466": {
-      "downloads": 783,
+      "downloads": 804,
       "url": "https://www.curseforge.com/wow/addons/mill-helper",
       "version": "1.11",
       "clients": [
@@ -40,16 +40,16 @@
       ]
     },
     "1343504": {
-      "downloads": 733,
+      "downloads": 814,
       "url": "https://www.curseforge.com/wow/addons/vendor-item-filter",
-      "version": "1.09",
+      "version": "1.10",
       "clients": [
         "forever",
         "mop"
       ]
     },
     "1349365": {
-      "downloads": 299,
+      "downloads": 308,
       "url": "https://www.curseforge.com/wow/addons/leave-instance-group",
       "version": "1.07",
       "clients": [
@@ -57,17 +57,17 @@
       ]
     },
     "1403777": {
-      "downloads": 6637,
+      "downloads": 7053,
       "url": "https://www.curseforge.com/wow/addons/handynotes-trove-of-the-thunder-king",
-      "version": "1.07",
+      "version": "1.08",
       "clients": [
         "mop"
       ]
     },
     "1431567": {
-      "downloads": 78866,
+      "downloads": 86373,
       "url": "https://www.curseforge.com/wow/addons/wow-translator",
-      "version": "2.17",
+      "version": "2.18",
       "clients": [
         "retail",
         "forever",
@@ -80,7 +80,7 @@
       ]
     },
     "1439079": {
-      "downloads": 697,
+      "downloads": 723,
       "url": "https://www.curseforge.com/wow/addons/move-extra-action-button",
       "version": "1.05",
       "clients": [
@@ -89,7 +89,7 @@
       ]
     },
     "1476012": {
-      "downloads": 181,
+      "downloads": 196,
       "url": "https://www.curseforge.com/wow/addons/azeroth-tic-tac-toe",
       "version": "1.07",
       "clients": [
@@ -97,7 +97,7 @@
       ]
     },
     "1549539": {
-      "downloads": 1349,
+      "downloads": 1442,
       "url": "https://www.curseforge.com/wow/addons/cursor-glow-rgb",
       "version": "1.08",
       "clients": [
@@ -112,23 +112,23 @@
       ]
     },
     "1700978": {
-      "downloads": 30298,
+      "downloads": 40487,
       "url": "https://www.curseforge.com/wow/addons/health-bar-text-forever",
-      "version": "1.11",
+      "version": "1.12",
       "clients": [
         "forever"
       ]
     },
     "1701053": {
-      "downloads": 15307,
+      "downloads": 18253,
       "url": "https://www.curseforge.com/wow/addons/seal-timers-forever",
-      "version": "1.13",
+      "version": "1.14",
       "clients": [
         "forever"
       ]
     },
     "1701856": {
-      "downloads": 2875,
+      "downloads": 3211,
       "url": "https://www.curseforge.com/wow/addons/map-fix-forever",
       "version": "1.04",
       "clients": [
@@ -136,15 +136,15 @@
       ]
     },
     "1713716": {
-      "downloads": 62465,
+      "downloads": 76950,
       "url": "https://www.curseforge.com/wow/addons/dungeon-quest-atlas",
-      "version": "3.13",
+      "version": "3.17",
       "clients": [
         "forever"
       ]
     },
     "1729936": {
-      "downloads": 415,
+      "downloads": 513,
       "url": "https://www.curseforge.com/wow/addons/emoji-react",
       "version": "1.07",
       "clients": [
@@ -152,15 +152,15 @@
       ]
     },
     "1743547": {
-      "downloads": 46741,
+      "downloads": 60235,
       "url": "https://www.curseforge.com/wow/addons/handynotes-dungeon-raid-locations-forever",
-      "version": "1.06",
+      "version": "1.07",
       "clients": [
         "forever"
       ]
     },
     "1744981": {
-      "downloads": 3438,
+      "downloads": 4183,
       "url": "https://www.curseforge.com/wow/addons/dr-tracker-forever",
       "version": "1.05",
       "clients": [
@@ -168,15 +168,15 @@
       ]
     },
     "1757790": {
-      "downloads": 9819,
+      "downloads": 15076,
       "url": "https://www.curseforge.com/wow/addons/gather-radar",
-      "version": "1.06",
+      "version": "1.08",
       "clients": [
         "forever"
       ]
     },
     "1788942": {
-      "downloads": 83,
+      "downloads": 123,
       "url": "https://www.curseforge.com/wow/addons/chocolate-xp-bar",
       "version": "1.02",
       "clients": [
@@ -191,25 +191,25 @@
       ]
     },
     "1796245": {
-      "downloads": 163,
+      "downloads": 273,
       "url": "https://www.curseforge.com/wow/addons/azeroth-ai",
-      "version": "1.05",
+      "version": "1.07",
       "clients": [
         "forever"
       ]
     },
     "1806190": {
-      "downloads": 252,
+      "downloads": 581,
       "url": "https://www.curseforge.com/wow/addons/rotation-guide",
-      "version": "1.05",
+      "version": "1.07",
       "clients": [
         "forever"
       ]
     },
     "1831424": {
-      "downloads": 0,
+      "downloads": 93,
       "url": "https://www.curseforge.com/wow/addons/profession-reagents",
-      "version": "1.01",
+      "version": "1.03",
       "clients": [
         "retail",
         "forever",
@@ -222,5 +222,5 @@
       ]
     }
   },
-  "date": "2026-11-23"
+  "date": "2026-11-29"
 }
