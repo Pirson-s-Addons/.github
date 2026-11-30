@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 344.186 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
+<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 345.507 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
 
 <p align="center"><a href="README.md">English</a> · <b>Español</b></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-es.svg" width="100%" alt="Logros"/></p>
 
-<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="300.000 descargas: Alcanza 300.000 descargas en CurseForge. El favorito del público: WoW Translator: 89.595 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
+<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="300.000 descargas: Alcanza 300.000 descargas en CurseForge. El favorito del público: WoW Translator: 89.776 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
 
 <p align="center"><img src="assets/header-collection-es.svg" width="100%" alt="Colección de addons"/></p>
 
