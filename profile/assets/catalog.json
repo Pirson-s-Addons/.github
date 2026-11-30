@@ -500,30 +500,6 @@
   "es": "Emojis en el chat y los bocadillos, y una rueda de reacciones sobre tu personaje."
  },
  {
-  "abbr": "lg",
-  "name": "Leave Instance Group",
-  "repo": "LeaveInstanceGroup",
-  "url": "https://www.curseforge.com/wow/addons/leave-instance-group",
-  "color": "#1eff00",
-  "license": 0,
-  "clients": [
-   [
-    "MoP Classic",
-    "MoP Classic"
-   ]
-  ],
-  "cat": [
-   "Utility",
-   "Utilidad"
-  ],
-  "one": [
-   "Leave instance groups from your portrait",
-   "Sal del grupo de instancia desde el retrato"
-  ],
-  "en": "Adds the missing Leave Instance Group option to your portrait menu.",
-  "es": "Añade la opción que falta para salir del grupo de instancia en tu retrato."
- },
- {
   "abbr": "ai",
   "name": "Azeroth AI",
   "repo": null,
@@ -546,6 +522,30 @@
   ],
   "en": "An in-game chatbot for WoW Forever: ask about the game without alt-tabbing.",
   "es": "Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego."
+ },
+ {
+  "abbr": "lg",
+  "name": "Leave Instance Group",
+  "repo": "LeaveInstanceGroup",
+  "url": "https://www.curseforge.com/wow/addons/leave-instance-group",
+  "color": "#1eff00",
+  "license": 0,
+  "clients": [
+   [
+    "MoP Classic",
+    "MoP Classic"
+   ]
+  ],
+  "cat": [
+   "Utility",
+   "Utilidad"
+  ],
+  "one": [
+   "Leave instance groups from your portrait",
+   "Sal del grupo de instancia desde el retrato"
+  ],
+  "en": "Adds the missing Leave Instance Group option to your portrait menu.",
+  "es": "Añade la opción que falta para salir del grupo de instancia en tu retrato."
  },
  {
   "abbr": "tt",
@@ -594,58 +594,6 @@
   ],
   "en": "Double right-click to use the Loot-A-Rang and loot from a distance. No bar slot.",
   "es": "Doble clic derecho para usar el Loot-A-Rang y despojar a distancia. Sin ranura."
- },
- {
-  "abbr": "cx",
-  "name": "Chocolate XP Bar",
-  "repo": "ChocolateXPBar",
-  "url": "https://www.curseforge.com/wow/addons/chocolate-xp-bar",
-  "color": "#1eff00",
-  "license": 0,
-  "clients": [
-   [
-    "Retail",
-    "Retail"
-   ],
-   [
-    "WoW Forever",
-    "WoW Forever"
-   ],
-   [
-    "MoP Classic",
-    "MoP Classic"
-   ],
-   [
-    "Cataclysm Classic",
-    "Cataclysm Classic"
-   ],
-   [
-    "Wrath Classic",
-    "Wrath Classic"
-   ],
-   [
-    "TBC Classic",
-    "TBC Classic"
-   ],
-   [
-    "Classic Era",
-    "Classic Era"
-   ],
-   [
-    "Legacy (WoD to Shadowlands)",
-    "Legado (WoD a Shadowlands)"
-   ]
-  ],
-  "cat": [
-   "Interface",
-   "Interfaz"
-  ],
-  "one": [
-   "A chocolate bar as your XP bar",
-   "Una tableta de chocolate como barra de XP"
-  ],
-  "en": "Just a chocolate bar for your experience bar, in five flavors.",
-  "es": "Una tableta de chocolate como barra de experiencia, en cinco sabores."
  },
  {
   "abbr": "pr",
@@ -698,5 +646,57 @@
   ],
   "en": "Which professions use each reagent and at what skill, plus disenchant results.",
   "es": "Qué profesiones usan cada componente y en qué nivel, y qué da al desencantar."
+ },
+ {
+  "abbr": "cx",
+  "name": "Chocolate XP Bar",
+  "repo": "ChocolateXPBar",
+  "url": "https://www.curseforge.com/wow/addons/chocolate-xp-bar",
+  "color": "#1eff00",
+  "license": 0,
+  "clients": [
+   [
+    "Retail",
+    "Retail"
+   ],
+   [
+    "WoW Forever",
+    "WoW Forever"
+   ],
+   [
+    "MoP Classic",
+    "MoP Classic"
+   ],
+   [
+    "Cataclysm Classic",
+    "Cataclysm Classic"
+   ],
+   [
+    "Wrath Classic",
+    "Wrath Classic"
+   ],
+   [
+    "TBC Classic",
+    "TBC Classic"
+   ],
+   [
+    "Classic Era",
+    "Classic Era"
+   ],
+   [
+    "Legacy (WoD to Shadowlands)",
+    "Legado (WoD a Shadowlands)"
+   ]
+  ],
+  "cat": [
+   "Interface",
+   "Interfaz"
+  ],
+  "one": [
+   "A chocolate bar as your XP bar",
+   "Una tableta de chocolate como barra de XP"
+  ],
+  "en": "Just a chocolate bar for your experience bar, in five flavors.",
+  "es": "Una tableta de chocolate como barra de experiencia, en cinco sabores."
  }
 ]
