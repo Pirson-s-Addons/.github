@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="434" height="98" viewBox="0 0 434 98" role="img" aria-label="Map Fix Forever: Fixes the green world map Downloads: 3,303">
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="98" viewBox="0 0 434 98" role="img" aria-label="Map Fix Forever: Fixes the green world map Downloads: 3,368">
   <defs>
     <linearGradient id="tip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11142a"/><stop offset="1" stop-color="#070812"/></linearGradient>
     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd100" stop-opacity="0"/><stop offset=".5" stop-color="#fff3b0"/><stop offset="1" stop-color="#ffd100" stop-opacity="0"/></linearGradient>
@@ -20,5 +20,5 @@
   <text class="l t" x="86" y="33" style="animation-delay:0.1s; font-size:16px; fill:#4aa3ff">Map Fix Forever</text>
   <text class="l" x="413" y="33" text-anchor="end" style="font-size:12px; fill:#9d9d9d; animation-delay:.1s">v1.04</text>
   <text class="l " x="86" y="54" style="animation-delay:0.2s; fill:#c9c9c9; font-size:12.5px">Fixes the green world map</text>
-  <text class="l " x="86" y="76" style="animation-delay:0.3s; fill:#9d9d9d; font-size:12.5px">Downloads: <tspan style="fill:#ffd100">3,303</tspan></text>
+  <text class="l " x="86" y="76" style="animation-delay:0.3s; fill:#9d9d9d; font-size:12.5px">Downloads: <tspan style="fill:#ffd100">3,368</tspan></text>
 </svg>

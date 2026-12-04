@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-en.svg" width="760" alt="Pirson's Addons shown as a legendary item tooltip: 23 addons, 354,693 downloads on CurseForge, 8 game clients. Retail, Classic and WoW Forever."/></p>
+<p align="center"><img src="assets/hero-en.svg" width="760" alt="Pirson's Addons shown as a legendary item tooltip: 23 addons, 371,717 downloads on CurseForge, 8 game clients. Retail, Classic and WoW Forever."/></p>
 
 <p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-en.svg" width="100%" alt="Achievements"/></p>
 
-<p align="center"><img src="assets/achievements-en.svg" width="100%" alt="350,000 Downloads: Reach 350,000 downloads on CurseForge. Fan Favorite: WoW Translator: 90,489 downloads. Collector: Publish 23 addons for 8 game clients."/></p>
+<p align="center"><img src="assets/achievements-en.svg" width="100%" alt="350,000 Downloads: Reach 350,000 downloads on CurseForge. Fan Favorite: WoW Translator: 91,999 downloads. Collector: Publish 23 addons for 8 game clients."/></p>
 
 <p align="center"><img src="assets/header-collection-en.svg" width="100%" alt="Addon Collection"/></p>
 
@@ -27,7 +27,7 @@
 
 <table width="100%">
 <tr>
-<td width="50%" align="center"><img src="assets/row-hb-en.svg" width="100%" alt="Health Bar Text Forever: Always-visible health and power text on player, target, focus and target of target." title="Always-visible health and power text on player, target, focus and target of target."/><br/><a href="https://github.com/Pirson-s-Addons/HealthBarTextForever"><img src="assets/link-code-en.svg" width="120" alt="Code: Health Bar Text Forever"/></a> <a href="https://www.curseforge.com/wow/addons/health-bar-text-forever"><img src="assets/link-curseforge-en.svg" width="120" alt="CurseForge: Health Bar Text Forever"/></a></td>
+<td width="50%" align="center"><img src="assets/row-hb-en.svg" width="100%" alt="Health Bar Text Forever: Always-visible health and power text on your unit and party frames, with profiles." title="Always-visible health and power text on your unit and party frames, with profiles."/><br/><a href="https://github.com/Pirson-s-Addons/HealthBarTextForever"><img src="assets/link-code-en.svg" width="120" alt="Code: Health Bar Text Forever"/></a> <a href="https://www.curseforge.com/wow/addons/health-bar-text-forever"><img src="assets/link-curseforge-en.svg" width="120" alt="CurseForge: Health Bar Text Forever"/></a></td>
 <td width="50%" align="center"><img src="assets/row-st-en.svg" width="100%" alt="Seal Timers Forever: Your active paladin seal on screen with its remaining time. Movable and resizable." title="Your active paladin seal on screen with its remaining time. Movable and resizable."/><br/><a href="https://github.com/Pirson-s-Addons/SealTimersForever"><img src="assets/link-code-en.svg" width="120" alt="Code: Seal Timers Forever"/></a> <a href="https://www.curseforge.com/wow/addons/seal-timers-forever"><img src="assets/link-curseforge-en.svg" width="120" alt="CurseForge: Seal Timers Forever"/></a></td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@
 </tr>
 </table>
 
-<p align="center"><sub>Numbers refresh every Monday from CurseForge. Last update: 2026-12-01.</sub></p>
+<p align="center"><sub>Numbers refresh every Monday from CurseForge. Last update: 2026-12-04.</sub></p>
 
 <details>
 <summary><b>Source code on GitHub</b></summary>
@@ -104,10 +104,10 @@
 - [Map Fix Forever](https://github.com/Pirson-s-Addons/MapFixForever)
 - [Cursor Glow RGB](https://github.com/Pirson-s-Addons/Cursor-Glow-RGB)
 - [Prospect Helper](https://github.com/Pirson-s-Addons/ProspectHelper)
+- [Rotation Guide](https://github.com/Pirson-s-Addons/RotationGuide)
 - [Vendor Item Filter](https://github.com/Pirson-s-Addons/VendorItemFilter)
 - [Mill Helper](https://github.com/Pirson-s-Addons/MillHelper)
 - [Move Extra Action Button](https://github.com/Pirson-s-Addons/MoveExtraActionButton)
-- [Rotation Guide](https://github.com/Pirson-s-Addons/RotationGuide)
 - [Emoji & React](https://github.com/Pirson-s-Addons/EmojiReact)
 - [Leave Instance Group](https://github.com/Pirson-s-Addons/LeaveInstanceGroup)
 - [Azeroth Tic-Tac-Toe](https://github.com/Pirson-s-Addons/AzerothTicTacToe)
