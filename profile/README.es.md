@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 371.717 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
+<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 382.917 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
 
 <p align="center"><a href="README.md">English</a> · <b>Español</b></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-es.svg" width="100%" alt="Logros"/></p>
 
-<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="350.000 descargas: Alcanza 350.000 descargas en CurseForge. El favorito del público: WoW Translator: 91.999 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
+<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="350.000 descargas: Alcanza 350.000 descargas en CurseForge. El favorito del público: Dungeon Quest Atlas: 93.866 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
 
 <p align="center"><img src="assets/header-collection-es.svg" width="100%" alt="Colección de addons"/></p>
 
@@ -70,7 +70,7 @@
 <table width="100%">
 <tr>
 <td width="50%" align="center"><img src="assets/row-dr-es.svg" width="100%" alt="DR Tracker Forever: Cuánto dura el siguiente control de masas en tu objetivo, tu foco y en ti." title="Cuánto dura el siguiente control de masas en tu objetivo, tu foco y en ti."/><br/><a href="https://github.com/Pirson-s-Addons/DRTrackerForever"><img src="assets/link-code-es.svg" width="120" alt="Código: DR Tracker Forever"/></a> <a href="https://www.curseforge.com/wow/addons/dr-tracker-forever"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: DR Tracker Forever"/></a></td>
-<td width="50%" align="center"><img src="assets/row-rg-es.svg" width="100%" alt="Rotation Guide: La rotación de tu clase en WoW Forever, para las 27 especializaciones." title="La rotación de tu clase en WoW Forever, para las 27 especializaciones."/><br/><a href="https://github.com/Pirson-s-Addons/RotationGuide"><img src="assets/link-code-es.svg" width="120" alt="Código: Rotation Guide"/></a> <a href="https://www.curseforge.com/wow/addons/rotation-guide"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Rotation Guide"/></a></td>
+<td width="50%" align="center"><img src="assets/row-rg-es.svg" width="100%" alt="Rotation Guide: La rotación de tu clase en WoW Forever, con guía en el libro y builds de talentos." title="La rotación de tu clase en WoW Forever, con guía en el libro y builds de talentos."/><br/><a href="https://github.com/Pirson-s-Addons/RotationGuide"><img src="assets/link-code-es.svg" width="120" alt="Código: Rotation Guide"/></a> <a href="https://www.curseforge.com/wow/addons/rotation-guide"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Rotation Guide"/></a></td>
 </tr>
 </table>
 
@@ -87,13 +87,13 @@
 </tr>
 </table>
 
-<p align="center"><sub>Las cifras se actualizan cada lunes desde CurseForge. Última actualización: 2026-12-04.</sub></p>
+<p align="center"><sub>Las cifras se actualizan cada lunes desde CurseForge. Última actualización: 2026-12-06.</sub></p>
 
 <details>
 <summary><b>Código fuente en GitHub</b></summary>
 
-- [WoW Translator](https://github.com/Pirson-s-Addons/WoW-Translator)
 - [Dungeon Quest Atlas](https://github.com/Pirson-s-Addons/DungeonQuestAtlas)
+- [WoW Translator](https://github.com/Pirson-s-Addons/WoW-Translator)
 - [HandyNotes: Dungeon & Raid Locations](https://github.com/Pirson-s-Addons/HandyNotes_DungeonRaidLocations-Forever)
 - [Health Bar Text Forever](https://github.com/Pirson-s-Addons/HealthBarTextForever)
 - [Seal Timers Forever](https://github.com/Pirson-s-Addons/SealTimersForever)
@@ -111,8 +111,8 @@
 - [Emoji & React](https://github.com/Pirson-s-Addons/EmojiReact)
 - [Leave Instance Group](https://github.com/Pirson-s-Addons/LeaveInstanceGroup)
 - [Azeroth Tic-Tac-Toe](https://github.com/Pirson-s-Addons/AzerothTicTacToe)
-- [Loot-A-Rang Classic](https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic)
 - [Profession Reagents](https://github.com/Pirson-s-Addons/ProfessionReagents)
+- [Loot-A-Rang Classic](https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic)
 - [Chocolate XP Bar](https://github.com/Pirson-s-Addons/ChocolateXPBar)
 
 </details>

@@ -1,5 +1,29 @@
 [
  {
+  "abbr": "dq",
+  "name": "Dungeon Quest Atlas",
+  "repo": "DungeonQuestAtlas",
+  "url": "https://www.curseforge.com/wow/addons/dungeon-quest-atlas",
+  "color": "#ff8000",
+  "license": 1,
+  "clients": [
+   [
+    "WoW Forever",
+    "WoW Forever"
+   ]
+  ],
+  "cat": [
+   "Quests",
+   "Misiones"
+  ],
+  "one": [
+   "Quests, bosses and loot of every dungeon",
+   "Misiones, jefes y botín de cada mazmorra"
+  ],
+  "en": "Every dungeon quest, boss and loot table in one journal, with chains and map pins.",
+  "es": "Misiones, jefes y botín de cada mazmorra en un diario, con cadenas y pines."
+ },
+ {
   "abbr": "wt",
   "name": "WoW Translator",
   "repo": "WoW-Translator",
@@ -50,30 +74,6 @@
   ],
   "en": "Translates WoW chat slang, abbreviations and dungeon names into 44 languages.",
   "es": "Traduce la jerga, abreviaturas y mazmorras del chat de WoW a 44 idiomas."
- },
- {
-  "abbr": "dq",
-  "name": "Dungeon Quest Atlas",
-  "repo": "DungeonQuestAtlas",
-  "url": "https://www.curseforge.com/wow/addons/dungeon-quest-atlas",
-  "color": "#ff8000",
-  "license": 1,
-  "clients": [
-   [
-    "WoW Forever",
-    "WoW Forever"
-   ]
-  ],
-  "cat": [
-   "Quests",
-   "Misiones"
-  ],
-  "one": [
-   "Quests, bosses and loot of every dungeon",
-   "Misiones, jefes y botín de cada mazmorra"
-  ],
-  "en": "Every dungeon quest, boss and loot table in one journal, with chains and map pins.",
-  "es": "Misiones, jefes y botín de cada mazmorra en un diario, con cadenas y pines."
  },
  {
   "abbr": "hn",
@@ -368,7 +368,7 @@
   "name": "Rotation Guide",
   "repo": "RotationGuide",
   "url": "https://www.curseforge.com/wow/addons/rotation-guide",
-  "color": "#1eff00",
+  "color": "#4aa3ff",
   "license": 0,
   "clients": [
    [
@@ -384,8 +384,8 @@
    "Your class rotation, all 27 specs",
    "La rotación de tu clase, 27 especializaciones"
   ],
-  "en": "Your class rotation on WoW Forever, for all 27 specs.",
-  "es": "La rotación de tu clase en WoW Forever, para las 27 especializaciones."
+  "en": "Your class rotation on WoW Forever, with a spellbook guide and talent builds.",
+  "es": "La rotación de tu clase en WoW Forever, con guía en el libro y builds de talentos."
  },
  {
   "abbr": "vf",
@@ -572,30 +572,6 @@
   "es": "Juega al tres en raya contra otro jugador apostando oro, con ranking e historial."
  },
  {
-  "abbr": "lr",
-  "name": "Loot-A-Rang Classic",
-  "repo": "Loot-A-Rang-Classic",
-  "url": "https://www.curseforge.com/wow/addons/loot-a-rang-classic",
-  "color": "#1eff00",
-  "license": 0,
-  "clients": [
-   [
-    "MoP Classic",
-    "MoP Classic"
-   ]
-  ],
-  "cat": [
-   "Quality of Life",
-   "Calidad de vida"
-  ],
-  "one": [
-   "Loot-A-Rang with a double right-click",
-   "Loot-A-Rang con doble clic derecho"
-  ],
-  "en": "Double right-click to use the Loot-A-Rang and loot from a distance. No bar slot.",
-  "es": "Doble clic derecho para usar el Loot-A-Rang y despojar a distancia. Sin ranura."
- },
- {
   "abbr": "pr",
   "name": "Profession Reagents",
   "repo": "ProfessionReagents",
@@ -646,6 +622,30 @@
   ],
   "en": "Which professions use each reagent and at what skill, plus disenchant results.",
   "es": "Qué profesiones usan cada componente y en qué nivel, y qué da al desencantar."
+ },
+ {
+  "abbr": "lr",
+  "name": "Loot-A-Rang Classic",
+  "repo": "Loot-A-Rang-Classic",
+  "url": "https://www.curseforge.com/wow/addons/loot-a-rang-classic",
+  "color": "#1eff00",
+  "license": 0,
+  "clients": [
+   [
+    "MoP Classic",
+    "MoP Classic"
+   ]
+  ],
+  "cat": [
+   "Quality of Life",
+   "Calidad de vida"
+  ],
+  "one": [
+   "Loot-A-Rang with a double right-click",
+   "Loot-A-Rang con doble clic derecho"
+  ],
+  "en": "Double right-click to use the Loot-A-Rang and loot from a distance. No bar slot.",
+  "es": "Doble clic derecho para usar el Loot-A-Rang y despojar a distancia. Sin ranura."
  },
  {
   "abbr": "cx",
