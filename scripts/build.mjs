@@ -85,8 +85,8 @@ const ADDONS = [
     en: ["Just a chocolate bar for your experience", "bar, in five flavors."],
     es: ["Una tableta de chocolate como barra de", "experiencia, en cinco sabores."] },
   { cf: 1806190, repo: "RotationGuide", name: "Rotation Guide", abbr: "RG", cat: "combat",
-    en: ["Your class rotation on WoW Forever,", "for all 27 specs."],
-    es: ["La rotación de tu clase en WoW Forever,", "para las 27 especializaciones."] },
+    en: ["Your class rotation on WoW Forever, with a", "spellbook guide and talent builds."],
+    es: ["La rotación de tu clase en WoW Forever, con", "guía en el libro y builds de talentos."] },
 ];
 assert.equal(new Set(ADDONS.map((a) => a.cf)).size, ADDONS.length);
 
