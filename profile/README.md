@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-en.svg" width="760" alt="Pirson's Addons shown as a legendary item tooltip: 23 addons, 389,145 downloads on CurseForge, 8 game clients. Retail, Classic and WoW Forever."/></p>
+<p align="center"><img src="assets/hero-en.svg" width="760" alt="Pirson's Addons shown as a legendary item tooltip: 23 addons, 405,189 downloads on CurseForge, 8 game clients. Retail, Classic and WoW Forever."/></p>
 
 <p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-en.svg" width="100%" alt="Achievements"/></p>
 
-<p align="center"><img src="assets/achievements-en.svg" width="100%" alt="350,000 Downloads: Reach 350,000 downloads on CurseForge. Fan Favorite: Dungeon Quest Atlas: 96,918 downloads. Collector: Publish 23 addons for 8 game clients."/></p>
+<p align="center"><img src="assets/achievements-en.svg" width="100%" alt="400,000 Downloads: Reach 400,000 downloads on CurseForge. Fan Favorite: Dungeon Quest Atlas: 104,713 downloads. Collector: Publish 23 addons for 8 game clients."/></p>
 
 <p align="center"><img src="assets/header-collection-en.svg" width="100%" alt="Addon Collection"/></p>
 
@@ -87,7 +87,7 @@
 </tr>
 </table>
 
-<p align="center"><sub>Numbers refresh every Monday from CurseForge. Last update: 2026-12-07.</sub></p>
+<p align="center"><sub>Numbers refresh every Monday from CurseForge. Last update: 2026-12-10.</sub></p>
 
 <details>
 <summary><b>Source code on GitHub</b></summary>
@@ -105,13 +105,13 @@
 - [Rotation Guide](https://github.com/Pirson-s-Addons/RotationGuide)
 - [Cursor Glow RGB](https://github.com/Pirson-s-Addons/Cursor-Glow-RGB)
 - [Prospect Helper](https://github.com/Pirson-s-Addons/ProspectHelper)
+- [Emoji & React](https://github.com/Pirson-s-Addons/EmojiReact)
 - [Vendor Item Filter](https://github.com/Pirson-s-Addons/VendorItemFilter)
 - [Mill Helper](https://github.com/Pirson-s-Addons/MillHelper)
-- [Emoji & React](https://github.com/Pirson-s-Addons/EmojiReact)
 - [Move Extra Action Button](https://github.com/Pirson-s-Addons/MoveExtraActionButton)
 - [Leave Instance Group](https://github.com/Pirson-s-Addons/LeaveInstanceGroup)
-- [Azeroth Tic-Tac-Toe](https://github.com/Pirson-s-Addons/AzerothTicTacToe)
 - [Profession Reagents](https://github.com/Pirson-s-Addons/ProfessionReagents)
+- [Azeroth Tic-Tac-Toe](https://github.com/Pirson-s-Addons/AzerothTicTacToe)
 - [Loot-A-Rang Classic](https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic)
 - [Chocolate XP Bar](https://github.com/Pirson-s-Addons/ChocolateXPBar)
 
