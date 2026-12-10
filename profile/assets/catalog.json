@@ -96,8 +96,8 @@
    "Dungeon and raid entrances on your map",
    "Entradas de mazmorras y bandas en el mapa"
   ],
-  "en": "Every dungeon and raid entrance on the zone map, continent map and minimap.",
-  "es": "Todas las entradas de mazmorras y bandas en el mapa de zona, continente y minimapa."
+  "en": "Dungeon and raid entrances on every map, plus zone levels when you hover a zone.",
+  "es": "Entradas de mazmorras y bandas en el mapa, y niveles de zona al pasar el ratón."
  },
  {
   "abbr": "hb",
