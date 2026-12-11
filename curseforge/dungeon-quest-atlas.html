@@ -102,7 +102,7 @@
 <tr><td><code>/dqa config</code></td><td>Opens the options</td></tr>
 <tr><td><code>/dqa mode</code></td><td>Choose Full Atlas or Adventure Mode</td></tr>
 <tr><td><code>/dqa runs</code></td><td>Opens the list of your dungeon runs</td></tr>
-<tr><td><code>/dqa tracker</code></td><td>Shows the dungeon run window again if you closed it</td></tr>
+<tr><td><code>/dqa tracker</code></td><td>Shows the dungeon run window again if you closed it (or Shift + right-click the minimap button)</td></tr>
 <tr><td><code>/dqa rolls</code></td><td>Opens the loot roll history</td></tr>
 <tr><td><code>/dqa rare</code></td><td>Shows a test rare alert, to see how it looks</td></tr>
 <tr><td><code>/dqa rfk</code></td><td>Opens a dungeon by its shortcut (<code>stocks</code>, <code>gnomer</code>, <code>dala</code>...)</td></tr>
@@ -173,11 +173,20 @@ if api and api.version == 1 then
     api.GetItemSources(itemID)        -- { { who, where, chance } | { quest, where }, ... } who drops it
     api.GetQuestPlaces(questID, &quot;starts&quot;) -- { { name, mapID, x, y }, ... } quest giver (&quot;ends&quot;: turn-in)
     api.GetRuns()                     -- { { key, name, started, duration, finished, deaths, bosses, loot, needs, party }, ... } your runs, newest first
+    api.EvaluateItem(link)            -- { pct, gain, empty, upgrade, blocked, lowerArmor, against } does the item upgrade you (Loot Advisor)
+    api.GetUpgradeAdvice(link)        -- { me, members = { { name, class, result } }, unknown } who in your group it upgrades most
 end</code></pre>
 <p><code>status</code> is one of <code>api.STATUS</code>: <code>AVAILABLE</code>, <code>IN_LOG</code>, <code>READY</code>, <code>COMPLETED</code>, <code>BLOCKED</code>. The <code>DungeonQuestAtlas</code> global is the addon's internal namespace: it is not stable, use the API.</p>
+<blockquote><p><strong>Dungeon locator:</strong> the way this addon finds your position, floor and group on the dungeon maps (its code, calibration and stair data, and the party messages) is not free to use. Any addon that copies, ports or reworks it from this code will be reported to the sites that host it. If you want to use it, <a href="https://github.com/Pirson-s-Addons/DungeonQuestAtlas/issues" rel="nofollow">open an issue</a> first and we will reach an agreement. See <a href="https://github.com/Pirson-s-Addons/DungeonQuestAtlas/blob/main/LICENSE" rel="nofollow">LICENSE</a>.</p></blockquote>
 <h3><span style="color: #ffd100;">Where the data comes from</span></h3>
 <p>Levels, factions, rewards, XP, bosses and loot come from the WoW Forever client (build 1.60.1, via <a href="https://foreverchanges.pro/dungeons" rel="nofollow">ForeverChanges</a>); quest chains and the NPCs that start and end each quest, with their coordinates, from <a href="https://www.wowhead.com/forever" rel="nofollow">Wowhead Forever</a>. Dungeon entrances, quest titles, objectives and item names come from your own game, in your language. Quests the Forever client doesn't list show a small "not verified" icon. Drops and rewards can still change with game patches. Raids come from Blizzard's roadmap and the BlizzCon demo; world event quests and the new reputations, from Wowhead Forever; the Onyxia attunement, from Wowhead Classic and Wowhead Forever.</p>
 <p>Quest descriptions are collected in the game: <code>/dqa collect on</code>, open the quests and turn them in, then <code>/dqa export</code> gives them as a Lua table. Pull requests welcome!</p>
+
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/Pirson-s-Addons/.github/main/profile/assets/cf/divider.png" alt="" width="836"></p>
+<h2 style="text-align: center;"><span style="color: #ffd100; font-family: georgia, serif;">Credits</span></h2>
+
+<p>The dungeon and raid maps are the work of <strong>Santiago Reyes</strong>, part of his cartography project <em>Atlas de Azeroth: Forever</em>. They are used with his permission.</p>
+<p>🌎 https://sreyesmaps.com/</p>
 
 <p style="text-align: center;"><img src="https://raw.githubusercontent.com/Pirson-s-Addons/.github/main/profile/assets/cf/divider.png" alt="" width="836"></p>
 <h2 style="text-align: center;"><span style="color: #ffd100; font-family: georgia, serif;">Support the project</span></h2>
@@ -296,7 +305,7 @@ end</code></pre>
 <tr><td><code>/dqa config</code></td><td>Abre las opciones</td></tr>
 <tr><td><code>/dqa mode</code></td><td>Elige Atlas completo o Modo aventura</td></tr>
 <tr><td><code>/dqa runs</code></td><td>Abre la lista de tus partidas de mazmorra</td></tr>
-<tr><td><code>/dqa tracker</code></td><td>Vuelve a mostrar la ventana de la partida si la cerraste</td></tr>
+<tr><td><code>/dqa tracker</code></td><td>Vuelve a mostrar la ventana de la partida si la cerraste (o Mayús + clic derecho en el botón del minimapa)</td></tr>
 <tr><td><code>/dqa rolls</code></td><td>Abre el historial de tiradas de botín</td></tr>
 <tr><td><code>/dqa rare</code></td><td>Enseña un aviso de raro de prueba, para ver cómo queda</td></tr>
 <tr><td><code>/dqa rfk</code></td><td>Abre una mazmorra por su atajo (<code>stocks</code>, <code>gnomer</code>, <code>dala</code>...)</td></tr>
@@ -367,11 +376,20 @@ if api and api.version == 1 then
     api.GetItemSources(itemID)        -- { { who, where, chance } | { quest, where }, ... } quién lo suelta
     api.GetQuestPlaces(questID, &quot;starts&quot;) -- { { name, mapID, x, y }, ... } quién da la misión (&quot;ends&quot;: dónde se entrega)
     api.GetRuns()                     -- { { key, name, started, duration, finished, deaths, bosses, loot, needs, party }, ... } tus partidas, la más reciente primero
+    api.EvaluateItem(link)            -- { pct, gain, empty, upgrade, blocked, lowerArmor, against } si el objeto te mejora (Loot Advisor)
+    api.GetUpgradeAdvice(link)        -- { me, members = { { name, class, result } }, unknown } a quién del grupo mejora más
 end</code></pre>
 <p><code>status</code> es uno de <code>api.STATUS</code>: <code>AVAILABLE</code>, <code>IN_LOG</code>, <code>READY</code>, <code>COMPLETED</code>, <code>BLOCKED</code>. El global <code>DungeonQuestAtlas</code> es el namespace interno del addon: no es estable, usa la API.</p>
+<blockquote><p><strong>Localizador de mazmorras:</strong> la forma en que este addon encuentra tu posición, tu planta y a tu grupo en los mapas de mazmorra (su código, los datos de calibración y de escaleras, y los mensajes al grupo) no es de uso libre. Cualquier addon que lo copie, lo porte o lo rehaga a partir de este código será reportado a las webs que lo alojen. Si quieres usarlo, <a href="https://github.com/Pirson-s-Addons/DungeonQuestAtlas/issues" rel="nofollow">abre un issue</a> primero y llegaremos a un acuerdo. Consulta la <a href="https://github.com/Pirson-s-Addons/DungeonQuestAtlas/blob/main/LICENSE" rel="nofollow">LICENSE</a>.</p></blockquote>
 <h3><span style="color: #ffd100;">De dónde salen los datos</span></h3>
 <p>Niveles, facciones, recompensas, experiencia, jefes y botín salen del cliente de WoW Forever (build 1.60.1, vía <a href="https://foreverchanges.pro/dungeons" rel="nofollow">ForeverChanges</a>); las cadenas y los PNJ de inicio y final, con sus coordenadas, de <a href="https://www.wowhead.com/forever" rel="nofollow">Wowhead Forever</a>. Las entradas, los títulos, los objetivos y los nombres de los objetos los da tu propio juego, en tu idioma. Las misiones que el cliente de Forever no tiene llevan un pequeño icono de "sin verificar". El botín y las recompensas pueden cambiar con los parches del juego. Las bandas salen de la hoja de ruta de Blizzard y de la demo de la BlizzCon; las misiones de eventos y las reputaciones nuevas, de Wowhead Forever; el requisito de acceso de Onyxia, de Wowhead Classic y Wowhead Forever.</p>
 <p>Las descripciones de las misiones se recogen en el juego: <code>/dqa collect on</code>, abre las misiones y entrégalas, y <code>/dqa export</code> las da como tabla Lua. ¡Se aceptan pull requests!</p>
+
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/Pirson-s-Addons/.github/main/profile/assets/cf/divider.png" alt="" width="836"></p>
+<h2 style="text-align: center;"><span style="color: #ffd100; font-family: georgia, serif;">Créditos</span></h2>
+
+<p>Los mapas de mazmorras y bandas son obra de <strong>Santiago Reyes</strong>, parte de su proyecto cartográfico <em>Atlas de Azeroth: Forever</em>. Se usan con su permiso.</p>
+<p>🌎 https://sreyesmaps.com/</p>
 
 <p style="text-align: center;"><img src="https://raw.githubusercontent.com/Pirson-s-Addons/.github/main/profile/assets/cf/divider.png" alt="" width="836"></p>
 <h2 style="text-align: center;"><span style="color: #ffd100; font-family: georgia, serif;">Apoya el proyecto</span></h2>
