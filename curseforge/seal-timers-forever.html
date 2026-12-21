@@ -32,8 +32,12 @@
 <li><strong><span style="color: #ffd100;">Recasting</span></strong> a seal restarts its timer; <strong>switching</strong> seals replaces the icon (only one seal is active in Forever).</li>
 <li>Detects every seal in your spellbook, including new Forever seals like <strong>Seal of Fury</strong>.</li>
 <li><strong><span style="color: #ffd100;">Running-out alert</span></strong>: the icon lights up in the last seconds of the seal (5 s by default) so you recast it in time. Pick the alert type (pulsing red glow, steady red glow, flashing icon or Blizzard's proc glow), its intensity and when it starts, with a live preview.</li>
+<li><strong><span style="color: #ffd100;">Seal switch alert</span></strong>: with the Unsealed Wrath talent, shows the seal to cast next once you have the stacks (3 by default), and the first one again when they are spent.</li>
+<li><strong><span style="color: #ffd100;">Real stacks in combat</span></strong>: with the talent added to Blizzard's Cooldown Manager, the Echo icon shows the game's own stack number. The <strong>Stacks</strong> tab checks each step for you.</li>
+<li><strong><span style="color: #ffd100;">Seal arc</span></strong>: optional crescent next to your character that empties with your seal, on the left, the right or both sides. It turns red and pulses when the seal is about to end and can follow your camera zoom.</li>
+<li><strong><span style="color: #ffd100;">A colour for each seal</span></strong>, on the arc and, if you want, on the border.</li>
 <li><strong><span style="color: #ffd100;">Border</span></strong>: optional border around the icons, with its thickness (1–6 px) and colour.</li>
-<li><strong><span style="color: #ffd100;">Movable</span></strong> anywhere on the screen and <strong>resizable</strong> from 50% to 300%: seal icons, swing bar, hit icon and Echo icon, each one on its own.</li>
+<li><strong><span style="color: #ffd100;">Movable</span></strong> anywhere on the screen and <strong>resizable</strong> from 50% to 300%: seal icons, swing bar, hit icon, Echo icon, switch alert and arc, each one on its own.</li>
 <li>Only runs for paladins. Lightweight, no libraries. Settings live in the game's own <strong>Options → AddOns</strong> panel.</li>
 </ul>
 
@@ -41,7 +45,7 @@
 <h2 style="text-align: center;"><span style="color: #ffd100; font-family: georgia, serif;">How to use</span></h2>
 
 <ul>
-<li><code>/stf</code> opens the settings: <strong>Lock position</strong> (untick it to drag the icons) and <strong>Size</strong>, an <strong>Alert</strong> tab for the running-out alert, a <strong>Border</strong> tab and a <strong>Position</strong> tab with sliders and a live preview.</li>
+<li><code>/stf</code> opens the settings: <strong>Lock position</strong> (untick it to drag the icons) and <strong>Size</strong>, a <strong>Stacks</strong> tab for the switch alert and the real stacks, an <strong>Arc</strong> tab, an <strong>Alert</strong> tab for the running-out alert, a <strong>Border</strong> tab and a <strong>Position</strong> tab with sliders and a live preview.</li>
 <li><code>/stf check</code> lists the seals in your spellbook and how each one is tracked in combat.</li>
 <li><code>/stf debug</code> writes every seal cast, aura change, the damage your target takes and your Echoes to the chat (for bug reports).</li>
 <li><code>/stf reset</code> clears the learned seal durations.</li>
@@ -129,8 +133,12 @@ end</code></pre>
 <li><strong><span style="color: #ffd100;">Relanzar</span></strong> un sello reinicia su tiempo; <strong>cambiar</strong> de sello sustituye el icono (en Forever solo hay un sello activo).</li>
 <li>Detecta todos los sellos de tu libro de hechizos, incluidos los nuevos de Forever como el <strong>Sello de Furia</strong>.</li>
 <li><strong><span style="color: #ffd100;">Aviso al acabarse</span></strong>: el icono se ilumina en los últimos segundos del sello (5 s por defecto) para que lo renueves a tiempo. Eliges el tipo de aviso (brillo rojo que late, brillo rojo fijo, icono que parpadea o el destello de Blizzard), su intensidad y cuándo empieza, con vista previa en vivo.</li>
+<li><strong><span style="color: #ffd100;">Aviso de cambio de sello</span></strong>: con el talento Cólera desellada, enseña el sello que toca lanzar cuando tienes las cargas (3 por defecto), y otra vez el primero cuando se han gastado.</li>
+<li><strong><span style="color: #ffd100;">Cargas reales en combate</span></strong>: con el talento añadido al Gestor de reutilizaciones de Blizzard, el icono del Eco enseña el número de cargas del propio juego. La pestaña <strong>Cargas</strong> comprueba cada paso.</li>
+<li><strong><span style="color: #ffd100;">Arco del sello</span></strong>: media luna opcional junto a tu personaje que se vacía con el sello, a la izquierda, a la derecha o a los dos lados. Se pone rojo y late cuando el sello se acaba y, si quieres, sigue el zoom de la cámara.</li>
+<li><strong><span style="color: #ffd100;">Un color para cada sello</span></strong>, en el arco y, si quieres, en el borde.</li>
 <li><strong><span style="color: #ffd100;">Borde</span></strong>: borde opcional alrededor de los iconos, con su grosor (1–6 px) y su color.</li>
-<li>Se puede <strong>mover</strong> a cualquier parte de la pantalla y <strong>cambiar de tamaño</strong> del 50 % al 300 %: iconos de sellos, barra de golpe, icono de golpe e icono del Eco, cada uno por separado.</li>
+<li>Se puede <strong>mover</strong> a cualquier parte de la pantalla y <strong>cambiar de tamaño</strong> del 50 % al 300 %: iconos de sellos, barra de golpe, icono de golpe, icono del Eco, aviso de cambio y arco, cada uno por separado.</li>
 <li>Solo se activa en paladines. Ligero, sin librerías. Los ajustes están en el panel del propio juego: <strong>Opciones → AddOns</strong>.</li>
 </ul>
 
@@ -138,7 +146,7 @@ end</code></pre>
 <h2 style="text-align: center;"><span style="color: #ffd100; font-family: georgia, serif;">Cómo se usa</span></h2>
 
 <ul>
-<li><code>/stf</code> abre los ajustes: <strong>Bloquear posición</strong> (desmárcalo para arrastrar los iconos) y <strong>Tamaño</strong>, una pestaña <strong>Aviso</strong> para el aviso al acabarse, una pestaña <strong>Borde</strong> y una pestaña <strong>Posición</strong> con deslizadores y muestra en vivo.</li>
+<li><code>/stf</code> abre los ajustes: <strong>Bloquear posición</strong> (desmárcalo para arrastrar los iconos) y <strong>Tamaño</strong>, una pestaña <strong>Cargas</strong> para el aviso de cambio y las cargas reales, una pestaña <strong>Arco</strong>, una pestaña <strong>Aviso</strong> para el aviso al acabarse, una pestaña <strong>Borde</strong> y una pestaña <strong>Posición</strong> con deslizadores y muestra en vivo.</li>
 <li><code>/stf check</code> lista los sellos de tu libro de hechizos y cómo se sigue cada uno en combate.</li>
 <li><code>/stf debug</code> escribe en el chat cada lanzamiento de sello, cambio de auras, el daño que recibe tu objetivo y tus Ecos (para reportar fallos).</li>
 <li><code>/stf reset</code> borra las duraciones de sellos aprendidas.</li>
