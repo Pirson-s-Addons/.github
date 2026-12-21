@@ -352,6 +352,30 @@
   "es": "Un aura RGB brillante alrededor del cursor, con formas, colores y animaciones."
  },
  {
+  "abbr": "er",
+  "name": "Emoji & React",
+  "repo": "EmojiReact",
+  "url": "https://www.curseforge.com/wow/addons/emoji-react",
+  "color": "#4aa3ff",
+  "license": 0,
+  "clients": [
+   [
+    "WoW Forever",
+    "WoW Forever"
+   ]
+  ],
+  "cat": [
+   "Chat & Communication",
+   "Chat y comunicación"
+  ],
+  "one": [
+   "Emojis and a reaction wheel in chat",
+   "Emojis y rueda de reacciones en el chat"
+  ],
+  "en": "Emojis in chat and speech bubbles, plus a reaction wheel above your character.",
+  "es": "Emojis en el chat y los bocadillos, y una rueda de reacciones sobre tu personaje."
+ },
+ {
   "abbr": "ph",
   "name": "Prospect Helper",
   "repo": "ProspectHelper",
@@ -386,30 +410,6 @@
   ],
   "en": "Prospect ores in one click for Jewelcrafting. Lists the ores in your bags.",
   "es": "Prospecta minerales en un clic para Joyería. Lista los minerales de tus bolsas."
- },
- {
-  "abbr": "er",
-  "name": "Emoji & React",
-  "repo": "EmojiReact",
-  "url": "https://www.curseforge.com/wow/addons/emoji-react",
-  "color": "#4aa3ff",
-  "license": 0,
-  "clients": [
-   [
-    "WoW Forever",
-    "WoW Forever"
-   ]
-  ],
-  "cat": [
-   "Chat & Communication",
-   "Chat y comunicación"
-  ],
-  "one": [
-   "Emojis and a reaction wheel in chat",
-   "Emojis y rueda de reacciones en el chat"
-  ],
-  "en": "Emojis in chat and speech bubbles, plus a reaction wheel above your character.",
-  "es": "Emojis en el chat y los bocadillos, y una rueda de reacciones sobre tu personaje."
  },
  {
   "abbr": "vf",
@@ -500,54 +500,6 @@
   "es": "Mueve el botón de acción extra y la barra de poder alternativo donde quieras."
  },
  {
-  "abbr": "ai",
-  "name": "Azeroth AI",
-  "repo": null,
-  "url": "https://www.curseforge.com/wow/addons/azeroth-ai",
-  "color": "#1eff00",
-  "license": 1,
-  "clients": [
-   [
-    "WoW Forever",
-    "WoW Forever"
-   ]
-  ],
-  "cat": [
-   "Assistant",
-   "Asistente"
-  ],
-  "one": [
-   "Ask an AI without leaving the game",
-   "Pregunta a una IA sin salir del juego"
-  ],
-  "en": "An in-game chatbot for WoW Forever: ask about the game without alt-tabbing.",
-  "es": "Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego."
- },
- {
-  "abbr": "lg",
-  "name": "Leave Instance Group",
-  "repo": "LeaveInstanceGroup",
-  "url": "https://www.curseforge.com/wow/addons/leave-instance-group",
-  "color": "#1eff00",
-  "license": 0,
-  "clients": [
-   [
-    "MoP Classic",
-    "MoP Classic"
-   ]
-  ],
-  "cat": [
-   "Utility",
-   "Utilidad"
-  ],
-  "one": [
-   "Leave instance groups from your portrait",
-   "Sal del grupo de instancia desde el retrato"
-  ],
-  "en": "Adds the missing Leave Instance Group option to your portrait menu.",
-  "es": "Añade la opción que falta para salir del grupo de instancia en tu retrato."
- },
- {
   "abbr": "pr",
   "name": "Profession Reagents",
   "repo": "ProfessionReagents",
@@ -598,6 +550,54 @@
   ],
   "en": "Which professions use each reagent and at what skill, plus disenchant results.",
   "es": "Qué profesiones usan cada componente y en qué nivel, y qué da al desencantar."
+ },
+ {
+  "abbr": "ai",
+  "name": "Azeroth AI",
+  "repo": null,
+  "url": "https://www.curseforge.com/wow/addons/azeroth-ai",
+  "color": "#1eff00",
+  "license": 1,
+  "clients": [
+   [
+    "WoW Forever",
+    "WoW Forever"
+   ]
+  ],
+  "cat": [
+   "Assistant",
+   "Asistente"
+  ],
+  "one": [
+   "Ask an AI without leaving the game",
+   "Pregunta a una IA sin salir del juego"
+  ],
+  "en": "An in-game chatbot for WoW Forever: ask about the game without alt-tabbing.",
+  "es": "Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego."
+ },
+ {
+  "abbr": "lg",
+  "name": "Leave Instance Group",
+  "repo": "LeaveInstanceGroup",
+  "url": "https://www.curseforge.com/wow/addons/leave-instance-group",
+  "color": "#1eff00",
+  "license": 0,
+  "clients": [
+   [
+    "MoP Classic",
+    "MoP Classic"
+   ]
+  ],
+  "cat": [
+   "Utility",
+   "Utilidad"
+  ],
+  "one": [
+   "Leave instance groups from your portrait",
+   "Sal del grupo de instancia desde el retrato"
+  ],
+  "en": "Adds the missing Leave Instance Group option to your portrait menu.",
+  "es": "Añade la opción que falta para salir del grupo de instancia en tu retrato."
  },
  {
   "abbr": "tt",

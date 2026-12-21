@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 454.873 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
+<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 485.128 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
 
 <p align="center"><a href="README.md">English</a> · <b>Español</b></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-es.svg" width="100%" alt="Logros"/></p>
 
-<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="450.000 descargas: Alcanza 450.000 descargas en CurseForge. El favorito del público: Dungeon Quest Atlas: 129.065 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
+<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="450.000 descargas: Alcanza 450.000 descargas en CurseForge. El favorito del público: Dungeon Quest Atlas: 144.650 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
 
 <p align="center"><img src="assets/header-collection-es.svg" width="100%" alt="Colección de addons"/></p>
 
@@ -87,7 +87,7 @@
 </tr>
 </table>
 
-<p align="center"><sub>Las cifras se actualizan cada lunes desde CurseForge. Última actualización: 2026-12-15.</sub></p>
+<p align="center"><sub>Las cifras se actualizan cada lunes desde CurseForge. Última actualización: 2026-12-21.</sub></p>
 
 <details>
 <summary><b>Código fuente en GitHub</b></summary>
@@ -104,13 +104,13 @@
 - [Map Fix Forever](https://github.com/Pirson-s-Addons/MapFixForever)
 - [Rotation Guide](https://github.com/Pirson-s-Addons/RotationGuide)
 - [Cursor Glow RGB](https://github.com/Pirson-s-Addons/Cursor-Glow-RGB)
-- [Prospect Helper](https://github.com/Pirson-s-Addons/ProspectHelper)
 - [Emoji & React](https://github.com/Pirson-s-Addons/EmojiReact)
+- [Prospect Helper](https://github.com/Pirson-s-Addons/ProspectHelper)
 - [Vendor Item Filter](https://github.com/Pirson-s-Addons/VendorItemFilter)
 - [Mill Helper](https://github.com/Pirson-s-Addons/MillHelper)
 - [Move Extra Action Button](https://github.com/Pirson-s-Addons/MoveExtraActionButton)
-- [Leave Instance Group](https://github.com/Pirson-s-Addons/LeaveInstanceGroup)
 - [Profession Reagents](https://github.com/Pirson-s-Addons/ProfessionReagents)
+- [Leave Instance Group](https://github.com/Pirson-s-Addons/LeaveInstanceGroup)
 - [Azeroth Tic-Tac-Toe](https://github.com/Pirson-s-Addons/AzerothTicTacToe)
 - [Loot-A-Rang Classic](https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic)
 - [Chocolate XP Bar](https://github.com/Pirson-s-Addons/ChocolateXPBar)
