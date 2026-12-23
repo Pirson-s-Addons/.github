@@ -42,16 +42,23 @@
 <h2 style="text-align: center;"><span style="color: #ffd100; font-family: georgia, serif;">Features</span></h2>
 
 <ul>
-<li>Glows the spell on the Blizzard action bars (stance bar included: paladin auras, warrior stances, druid forms, stealth) and shows it in a movable icon.</li>
+<li>Glows the spell on the Blizzard action bars (stance bar included: paladin auras, warrior stances, druid forms, stealth) and shows it in a movable icon, which pops up big every time the next spell changes.</li>
+<li><strong><span style="color: #ffd100;">Interrupt warning</span></strong>: when your target casts something you can interrupt and your interrupt is ready (Kick, Pummel, Shield Bash, Counterspell, Earth Shock, Silence, Feral Charge), its button glows blue and its icon pulses next to the floating icon. Works in combat even though Forever hides whether a cast can be interrupted: the game itself decides when it shows.</li>
 <li>Picks the rotation from the talent tree of the build you follow in the talent window, or from the tree where you spent the most points. Primary and secondary talents keep their own build.</li>
 <li><strong><span style="color: #ffd100;">Guide for new players</span></strong>, a page of your spellbook (its tab with the logo, or <code>/rg guide</code>): pick a tree with its tab, see how it plays, what you can learn at your trainer right now, what to put on your action bars 1 and 2 (only the spells you know, racials included; drag them straight onto your bar), why each step of the rotation is where it is and the talent build point by point.</li>
-<li><strong><span style="color: #ffd100;">Talent builds in the talent window</span></strong>: 90 Wowhead builds for the 27 trees. Pick one next to the search box and each talent shows its order and how many points to add (green now, yellow later, red to remove). <strong>Step by step</strong> lights up only the next talent and greys out the game's green borders, so you learn them in order.</li>
+<li><strong><span style="color: #ffd100;">Talent builds in the talent window</span></strong>: 90 Wowhead builds for the 27 trees. Pick one next to the search box and each talent shows its order and how many points to add (green now, yellow later, red to remove). <strong>Step by step</strong> lights up only the next talent and greys out the game's green borders, so you learn them in order. The build and Step by step can also be chosen in the guide.</li>
+<li><strong><span style="color: #ffd100;">Your own talent builds</span></strong>: build one in Wowhead's WoW Forever talent calculator (in the order you want to learn it) and paste the link with <em>Import a build</em> in the build menu. It shows under <strong>My builds</strong> with the name you give it, on every character of that class. <em>Share in chat</em> sends it as <code>[RotationGuide: name - you] RG:...</code>: players with the addon see a link that imports it with one click; without the addon they see the code, which they can paste later. <em>Copy Wowhead link</em> opens it back in the calculator.</li>
+<li><strong><span style="color: #ffd100;">Minimap button</span></strong>: left click opens the guide, right click the options (also in the game's addon menu). Hide it in the options.</li>
+<li><strong><span style="color: #ffd100;">Gamepad</span></strong>: the guide and the import/export window work with a gamepad (D-pad or left stick to move, A to press, B to go back, right stick to scroll). With the game's gamepad interface, <code>/rg guide</code> (put it in a macro on your bar) opens the guide in its own window, as the spellbook belongs to the game's gamepad navigation. The floating icon shows the gamepad button of the spell on the gamepad action ring (L2, R2 or L2+R2 + button), and that ring slot glows.</li>
 <li><strong><span style="color: #ffd100;">Your own rotation</span></strong>: in <em>Options > AddOns > Rotation Guide > My rotation</em> (or <code>/rg editor</code>) create per-tree profiles with the spells in your spellbook, order them and choose when each one is used. <strong>Export</strong> gives you a code to share; <strong>Import</strong> saves a friend's code as a new profile without touching yours, and you can switch profiles any time.</li>
 <li>Only suggests spells you know, picking your highest rank.</li>
 <li>Settings per character, or the same on all your characters with <em>Use the same settings on all my characters</em> in <code>/rg</code>.</li>
 <li>Works around Forever's hidden combat data: it tracks your own DoTs, buffs and totems from your casts.</li>
 <li><strong><span style="color: #ffd100;">Heal warning</span></strong>: when your health drops below a threshold (40 % by default), your self-heal or defensive (Flash Heal, Evasion, Shield Wall...) covers the icon and glows red on your bar. Health is hidden from addons in Forever, so the game itself decides when it shows: the addon never reads your health.</li>
 <li><strong><span style="color: #ffd100;">Adapts to the situation</span></strong>: long buffs, weapon imbues and your pet before the pull; big cooldowns saved for elites and bosses; tank trees play their damage tree when solo; AoE, melee/ranged, stealth and shapeshift aware.</li>
+<li>Also glows on Bartender4, ElvUI and Dominos bars, with the key you set there.</li>
+<li>Glows on the shaman totem bar and suggests the totems you keep there. Any totem of the same element counts.</li>
+<li>Reads your macros: they glow for every spell they cast (can be turned off).</li>
 </ul>
 
 <p style="text-align: center;"><img src="https://raw.githubusercontent.com/Pirson-s-Addons/.github/main/profile/assets/cf/divider.png" alt="" width="836"></p>
@@ -63,6 +70,7 @@
 <tr><td><code>/rg</code></td><td>Opens the options</td></tr>
 <tr><td><code>/rg toggle</code></td><td>Turn on / off</td></tr>
 <tr><td><code>/rg single</code></td><td>Force single target (ignore AoE rules)</td></tr>
+<tr><td><code>/rg interrupt</code></td><td>Turn the interrupt warning on / off</td></tr>
 <tr><td><code>/rg icon</code> · <code>/rg glow</code></td><td>Show / hide the icon or the bar glow</td></tr>
 <tr><td><code>/rg lock</code> · <code>/rg reset</code></td><td>Lock the icon (Shift + drag moves it) / move it back</td></tr>
 <tr><td><code>/rg heal 40</code></td><td>Heal warning threshold in % (<code>/rg heal 0</code> turns it off)</td></tr>
@@ -166,16 +174,23 @@ end</code></pre>
 <h2 style="text-align: center;"><span style="color: #ffd100; font-family: georgia, serif;">Funciones</span></h2>
 
 <ul>
-<li>Hace brillar el hechizo en las barras de Blizzard (también la de posturas: auras de paladín, posturas de guerrero, formas de druida, sigilo) y lo muestra en un icono que puedes mover.</li>
+<li>Hace brillar el hechizo en las barras de Blizzard (también la de posturas: auras de paladín, posturas de guerrero, formas de druida, sigilo) y lo muestra en un icono que puedes mover, que aparece grande cada vez que cambia el siguiente hechizo.</li>
+<li><strong><span style="color: #ffd100;">Aviso de interrupción</span></strong>: cuando tu objetivo lanza algo que puedes interrumpir y tu interrupción está lista (Patada, Zurrar, Azote de escudo, Contrahechizo, Choque de tierra, Silencio, Carga feral), su botón brilla en azul y su icono late junto al icono flotante. Funciona en combate aunque Forever oculta si un lanzamiento se puede interrumpir: es el propio juego el que decide cuándo se ve.</li>
 <li>Elige la rotación de la rama de la build que sigues en la ventana de talentos, o de la rama donde tienes más puntos. Los talentos principales y secundarios guardan cada uno su build.</li>
 <li><strong><span style="color: #ffd100;">Guía para nuevos jugadores</span></strong>, una página de tu libro de hechizos (su pestaña con el logo, o <code>/rg guide</code>): elige una rama con su pestaña y mira cómo se juega, qué puedes aprender ya en tu instructor, qué poner en tus barras de acción 1 y 2 (solo los hechizos que conoces, raciales incluidas; los arrastras directamente a tu barra), por qué va cada paso de la rotación donde va y la build de talentos punto a punto.</li>
-<li><strong><span style="color: #ffd100;">Builds de talentos en la ventana de talentos</span></strong>: 90 builds de Wowhead para las 27 ramas. Elige una junto al buscador y cada talento muestra su orden y cuántos puntos ponerle (verde ya, amarillo después, rojo a quitar). <strong>Paso a paso</strong> enciende solo el siguiente talento y apaga en gris los bordes verdes del juego, para aprenderlos en orden.</li>
+<li><strong><span style="color: #ffd100;">Builds de talentos en la ventana de talentos</span></strong>: 90 builds de Wowhead para las 27 ramas. Elige una junto al buscador y cada talento muestra su orden y cuántos puntos ponerle (verde ya, amarillo después, rojo a quitar). <strong>Paso a paso</strong> enciende solo el siguiente talento y apaga en gris los bordes verdes del juego, para aprenderlos en orden. La build y Paso a paso también se eligen en la guía.</li>
+<li><strong><span style="color: #ffd100;">Tus propias builds de talentos</span></strong>: móntala en el calculador de talentos de WoW Forever de Wowhead (en el orden en que quieras aprenderla) y pega el enlace con <em>Importar una build</em> en el menú de builds. Sale en <strong>Propias</strong> con el nombre que le pongas, en todos tus personajes de esa clase. <em>Compartir en el chat</em> la envía como <code>[RotationGuide: nombre - tú] RG:...</code>: quien tiene el addon ve un enlace que la importa con un clic; sin el addon se ve el código, que puede pegar después. <em>Copiar enlace de Wowhead</em> la vuelve a abrir en el calculador.</li>
+<li><strong><span style="color: #ffd100;">Botón en el minimapa</span></strong>: clic izquierdo abre la guía y clic derecho las opciones (también en el menú de addons del juego). Se oculta en las opciones.</li>
+<li><strong><span style="color: #ffd100;">Mando</span></strong>: la guía y la ventana de importar y exportar se usan con mando (cruceta o stick izquierdo para moverte, A para pulsar, B para volver, stick derecho para desplazar). Con la interfaz de mando del juego, <code>/rg guide</code> (ponlo en una macro de tu barra) abre la guía en su propia ventana, porque el libro es de la navegación con mando del juego. El icono flotante muestra el botón del mando del hechizo en el anillo de acción (L2, R2 o L2+R2 + botón), y esa casilla del anillo brilla.</li>
 <li><strong><span style="color: #ffd100;">Tu propia rotación</span></strong>: en <em>Opciones > AddOns > Rotation Guide > Mi rotación</em> (o <code>/rg editor</code>) creas perfiles por rama con los hechizos de tu libro, los ordenas y eliges cuándo se usa cada uno. <strong>Exportar</strong> te da un código para compartirlo; <strong>Importar</strong> guarda el de un amigo como un perfil nuevo sin tocar el tuyo, y cambias de perfil cuando quieras.</li>
 <li>Solo propone hechizos que conoces, y siempre el rango más alto.</li>
 <li>Ajustes por personaje, o los mismos en todos tus personajes con <em>Usar los mismos ajustes en todos mis personajes</em> en <code>/rg</code>.</li>
 <li>Esquiva los datos de combate ocultos de Forever: lleva la cuenta de tus DoTs, buffs y tótems a partir de lo que lanzas.</li>
 <li><strong><span style="color: #ffd100;">Aviso de cura</span></strong>: cuando tu vida baja de un umbral (40 % por defecto), tu cura o defensivo propio (Destello de luz, Evasión, Muro de escudo...) tapa el icono y brilla en rojo en tu barra. En Forever la vida está oculta para los addons, así que es el propio juego el que decide cuándo se ve: el addon nunca lee tu vida.</li>
 <li><strong><span style="color: #ffd100;">Se adapta a la situación</span></strong>: buffs largos, encantamientos de arma y mascota antes de pelear; cooldowns grandes guardados para élites y jefes; las ramas de tanque usan la de daño cuando vas solo; tiene en cuenta área, melee/distancia, sigilo y formas.</li>
+<li>También brilla en las barras de Bartender4, ElvUI y Dominos, con la tecla que tengas puesta en ellas.</li>
+<li>Brilla en la barra de tótems del chamán y pide los tótems que lleves en ella. Vale cualquier tótem del mismo elemento.</li>
+<li>Lee tus macros: brillan por cada hechizo que lanzan (se puede apagar).</li>
 </ul>
 
 <p style="text-align: center;"><img src="https://raw.githubusercontent.com/Pirson-s-Addons/.github/main/profile/assets/cf/divider.png" alt="" width="836"></p>
@@ -187,6 +202,7 @@ end</code></pre>
 <tr><td><code>/rg</code></td><td>Abre las opciones</td></tr>
 <tr><td><code>/rg toggle</code></td><td>Activa / desactiva</td></tr>
 <tr><td><code>/rg single</code></td><td>Fuerza un solo objetivo (ignora las reglas de área)</td></tr>
+<tr><td><code>/rg interrupt</code></td><td>Activa / desactiva el aviso de interrupción</td></tr>
 <tr><td><code>/rg icon</code> · <code>/rg glow</code></td><td>Muestra / oculta el icono o el brillo de la barra</td></tr>
 <tr><td><code>/rg lock</code> · <code>/rg reset</code></td><td>Bloquea el icono (Mayús + arrastrar lo mueve) / lo devuelve a su sitio</td></tr>
 <tr><td><code>/rg heal 40</code></td><td>Umbral del aviso de cura en % (<code>/rg heal 0</code> lo desactiva)</td></tr>
