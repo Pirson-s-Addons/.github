@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 23 addons, 485.128 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
+<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 24 addons, 485.128 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
 
 <p align="center"><a href="README.md">English</a> · <b>Español</b></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-es.svg" width="100%" alt="Logros"/></p>
 
-<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="450.000 descargas: Alcanza 450.000 descargas en CurseForge. El favorito del público: Dungeon Quest Atlas: 144.650 descargas. Coleccionista: Publica 23 addons para 8 clientes del juego."/></p>
+<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="450.000 descargas: Alcanza 450.000 descargas en CurseForge. El favorito del público: Dungeon Quest Atlas: 144.650 descargas. Coleccionista: Publica 24 addons para 8 clientes del juego."/></p>
 
 <p align="center"><img src="assets/header-collection-es.svg" width="100%" alt="Colección de addons"/></p>
 
@@ -36,6 +36,7 @@
 </tr>
 <tr>
 <td width="50%" align="center"><img src="assets/row-cx-es.svg" width="100%" alt="Chocolate XP Bar: Una tableta de chocolate como barra de experiencia, en cinco sabores." title="Una tableta de chocolate como barra de experiencia, en cinco sabores."/><br/><a href="https://github.com/Pirson-s-Addons/ChocolateXPBar"><img src="assets/link-code-es.svg" width="120" alt="Código: Chocolate XP Bar"/></a> <a href="https://www.curseforge.com/wow/addons/chocolate-xp-bar"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Chocolate XP Bar"/></a></td>
+<td width="50%" align="center"><img src="assets/row-to-es.svg" width="100%" alt="Transmog Outfits Forever: Mira en 3D los atuendos de todos tus personajes y cámbiate donde quieras." title="Mira en 3D los atuendos de todos tus personajes y cámbiate donde quieras."/><br/><a href="https://github.com/Pirson-s-Addons/TransmogOutfitsForever"><img src="assets/link-code-es.svg" width="120" alt="Código: Transmog Outfits Forever"/></a> <a href="https://www.curseforge.com/wow/addons/transmog-outfits-forever"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Transmog Outfits Forever"/></a></td>
 </tr>
 </table>
 
@@ -114,6 +115,7 @@
 - [Azeroth Tic-Tac-Toe](https://github.com/Pirson-s-Addons/AzerothTicTacToe)
 - [Loot-A-Rang Classic](https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic)
 - [Chocolate XP Bar](https://github.com/Pirson-s-Addons/ChocolateXPBar)
+- [Transmog Outfits Forever](https://github.com/Pirson-s-Addons/TransmogOutfitsForever)
 
 </details>
 
@@ -133,7 +135,7 @@ Las pull requests son bienvenidas: haz un fork del repositorio, crea una rama y 
 
 ## Licencia
 
-Todos los addons usan la licencia MIT, excepto **Dungeon Quest Atlas** y **Azeroth AI** (todos los derechos reservados). Cada repositorio incluye su propio archivo `LICENSE`.
+Todos los addons usan la licencia MIT, excepto **Dungeon Quest Atlas**, **Azeroth AI** y **Transmog Outfits Forever** (todos los derechos reservados). Cada repositorio incluye su propio archivo `LICENSE`.
 
 <br/>
 

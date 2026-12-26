@@ -87,6 +87,9 @@ const ADDONS = [
   { cf: 1806190, repo: "RotationGuide", name: "Rotation Guide", abbr: "RG", cat: "combat",
     en: ["Your class rotation on WoW Forever, with a", "spellbook guide and talent builds."],
     es: ["La rotación de tu clase en WoW Forever, con", "guía en el libro y builds de talentos."] },
+  { cf: 1906374, repo: "TransmogOutfitsForever", name: "Transmog Outfits Forever", abbr: "TO", cat: "ui",
+    en: ["See the saved transmog outfits of all your", "characters in 3D and change yours anywhere."],
+    es: ["Mira en 3D los atuendos de todos tus", "personajes y cámbiate donde quieras."] },
 ];
 assert.equal(new Set(ADDONS.map((a) => a.cf)).size, ADDONS.length);
 
@@ -309,6 +312,7 @@ const ONE = {
   TT: ["social", "Tic-Tac-Toe with gold bets", "Tres en raya apostando oro"],
   AI: ["social", "Ask an AI without leaving the game", "Pregunta a una IA sin salir del juego"],
   CX: ["ui", "A chocolate bar as your XP bar", "Una tableta de chocolate como barra de XP"],
+  TO: ["ui", "Transmog outfits of all your characters", "Atuendos de todos tus personajes"],
   RG: ["combat", "Your class rotation, all 27 specs", "La rotación de tu clase, 27 especializaciones"],
 };
 const CARD_DL = ["Downloads", "Descargas"];
@@ -429,7 +433,7 @@ each("button-curseforge", (lang) => svg(260, 52, "CurseForge", `
   <text class="t" x="130" y="33" text-anchor="middle" style="font-size:18px; fill:url(#goldtext)">${lang === "en" ? "Get them on CurseForge" : "Descárgalos en CurseForge"}</text>`));
 
 // ---------- 10. Header + footer for each addon's own README (linked from the addon repos by raw URL) ----------
-const ARR = new Set(["DQ", "AI"]); // All Rights Reserved; the rest are MIT
+const ARR = new Set(["DQ", "AI", "TO"]); // All Rights Reserved; the rest are MIT
 const RH_T = {
   en: { dl: "downloads", all: "Every client", lic: ["MIT License", "All rights reserved"], part: "Part of Pirson's Addons", see: "See all addons →" },
   es: { dl: "descargas", all: "Todos los clientes", lic: ["Licencia MIT", "Todos los derechos reservados"], part: "Parte de Pirson's Addons", see: "Ver todos los addons →" },
@@ -574,7 +578,7 @@ Pull requests are welcome: fork the repository, create a branch and open a Pull 
 
 ## License
 
-Every addon is under the MIT License, except **Dungeon Quest Atlas** and **Azeroth AI** (All Rights Reserved). Each repository includes its own \`LICENSE\` file.` },
+Every addon is under the MIT License, except **Dungeon Quest Atlas**, **Azeroth AI** and **Transmog Outfits Forever** (All Rights Reserved). Each repository includes its own \`LICENSE\` file.` },
   es: { file: "README.es.md", other: `<a href="README.md">English</a> · <b>Español</b>`,
     hero: `Pirson's Addons como el tooltip de un objeto legendario: ${rows.length} addons, ${fmt(total, "es")} descargas en CurseForge, ${usedClients.length} clientes del juego. Retail, Classic y WoW Forever.`,
     btn: "Descárgalos en CurseForge", src: "Código fuente en GitHub", note: `Las cifras se actualizan cada lunes desde CurseForge. Última actualización: ${data.date}.`,
@@ -584,7 +588,7 @@ Las pull requests son bienvenidas: haz un fork del repositorio, crea una rama y 
 
 ## Licencia
 
-Todos los addons usan la licencia MIT, excepto **Dungeon Quest Atlas** y **Azeroth AI** (todos los derechos reservados). Cada repositorio incluye su propio archivo \`LICENSE\`.` },
+Todos los addons usan la licencia MIT, excepto **Dungeon Quest Atlas**, **Azeroth AI** y **Transmog Outfits Forever** (todos los derechos reservados). Cada repositorio incluye su propio archivo \`LICENSE\`.` },
 };
 const img = (f, alt, w = "100%") => `<img src="assets/${f}" width="${w}" alt="${esc(alt)}"/>`;
 // title = the full description on hover, so rows stay one line

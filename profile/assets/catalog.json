@@ -698,5 +698,29 @@
   ],
   "en": "Just a chocolate bar for your experience bar, in five flavors.",
   "es": "Una tableta de chocolate como barra de experiencia, en cinco sabores."
+ },
+ {
+  "abbr": "to",
+  "name": "Transmog Outfits Forever",
+  "repo": "TransmogOutfitsForever",
+  "url": "https://www.curseforge.com/wow/addons/transmog-outfits-forever",
+  "color": "#1eff00",
+  "license": 1,
+  "clients": [
+   [
+    "WoW Forever",
+    "WoW Forever"
+   ]
+  ],
+  "cat": [
+   "Interface",
+   "Interfaz"
+  ],
+  "one": [
+   "Transmog outfits of all your characters",
+   "Atuendos de todos tus personajes"
+  ],
+  "en": "See the saved transmog outfits of all your characters in 3D and change yours anywhere.",
+  "es": "Mira en 3D los atuendos de todos tus personajes y cámbiate donde quieras."
  }
 ]
