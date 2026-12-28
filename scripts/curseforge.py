@@ -161,7 +161,10 @@ def shots(block):
     if len(pairs) == 1:
         src, cap = pairs[0]
         return gifs + f'<p style="text-align: center;"><img src="{absurl(src)}" alt="{html.escape(cap)}" width="760"><br><em>{cap}</em></p>'
-    cells = [f'<td style="text-align: center;"><img src="{absurl(s)}" alt="{html.escape(c)}" width="400"><br><em>{c}</em></td>' for s, c in pairs]
+    def width(src):  # a picture smaller than the cell keeps the width its README gives it: stretched, it blurs
+        m = re.search(re.escape(src) + r'"[^>]*? width="(\d+)"', block)
+        return min(400, int(m.group(1))) if m else 400
+    cells = [f'<td style="text-align: center;"><img src="{absurl(s)}" alt="{html.escape(c)}" width="{width(s)}"><br><em>{c}</em></td>' for s, c in pairs]
     trs = "\n".join("<tr>\n" + "\n".join(cells[k:k + 2]) + "\n</tr>" for k in range(0, len(cells), 2))
     return gifs + f'<table style="margin-left: auto; margin-right: auto;">\n<tbody>\n{trs}\n</tbody>\n</table>'
 
