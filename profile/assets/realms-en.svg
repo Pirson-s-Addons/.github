@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="388" viewBox="0 0 840 388" role="img" aria-label="Realm Selection: Retail 4, WoW Forever 18, MoP Classic 12, Cataclysm Classic 6, Wrath Classic 6, TBC Classic 7, Classic Era 4, Legacy (WoD to Shadowlands) 4">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="388" viewBox="0 0 840 388" role="img" aria-label="Realm Selection: Retail 4, WoW Forever 18, MoP Classic 13, Cataclysm Classic 6, Wrath Classic 6, TBC Classic 8, Classic Era 5, Legacy (WoD to Shadowlands) 4">
   <defs>
     <linearGradient id="tip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11142a"/><stop offset="1" stop-color="#070812"/></linearGradient>
     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd100" stop-opacity="0"/><stop offset=".5" stop-color="#fff3b0"/><stop offset="1" stop-color="#ffd100" stop-opacity="0"/></linearGradient>
@@ -39,8 +39,8 @@
   <g class="l" style="animation-delay:0.40s">
     <rect x="30" y="138" width="780" height="30" rx="4" fill="#ffffff12"/>
     <text x="48" y="160" style="fill:#ffd100">MoP Classic</text>
-    <rect x="420" y="147" width="146.66666666666666" height="12" rx="3" fill="url(#goldtext)" opacity=".85"/>
-    <text x="576.6666666666666" y="160">12</text>
+    <rect x="420" y="147" width="158.88888888888889" height="12" rx="3" fill="url(#goldtext)" opacity=".85"/>
+    <text x="588.8888888888889" y="160">13</text>
     <text x="790" y="160" text-anchor="end" style="fill:#1eff00">High</text>
   </g>
   <g class="l" style="animation-delay:0.50s">
@@ -60,16 +60,16 @@
   <g class="l" style="animation-delay:0.70s">
     <rect x="30" y="240" width="780" height="30" rx="4" fill="#ffffff08"/>
     <text x="48" y="262" style="fill:#ffd100">TBC Classic</text>
-    <rect x="420" y="249" width="85.55555555555556" height="12" rx="3" fill="url(#goldtext)" opacity=".85"/>
-    <text x="515.5555555555555" y="262">7</text>
+    <rect x="420" y="249" width="97.77777777777777" height="12" rx="3" fill="url(#goldtext)" opacity=".85"/>
+    <text x="527.7777777777778" y="262">8</text>
     <text x="790" y="262" text-anchor="end" style="fill:#ffd100">Medium</text>
   </g>
   <g class="l" style="animation-delay:0.80s">
     <rect x="30" y="274" width="780" height="30" rx="4" fill="#ffffff12"/>
     <text x="48" y="296" style="fill:#ffd100">Classic Era</text>
-    <rect x="420" y="283" width="48.888888888888886" height="12" rx="3" fill="url(#goldtext)" opacity=".85"/>
-    <text x="478.8888888888889" y="296">4</text>
-    <text x="790" y="296" text-anchor="end" style="fill:#ff8040">Low</text>
+    <rect x="420" y="283" width="61.111111111111114" height="12" rx="3" fill="url(#goldtext)" opacity=".85"/>
+    <text x="491.1111111111111" y="296">5</text>
+    <text x="790" y="296" text-anchor="end" style="fill:#ffd100">Medium</text>
   </g>
   <g class="l" style="animation-delay:0.90s">
     <rect x="30" y="308" width="780" height="30" rx="4" fill="#ffffff08"/>

@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-en.svg" width="760" alt="Pirson's Addons shown as a legendary item tooltip: 24 addons, 485,128 downloads on CurseForge, 8 game clients. Retail, Classic and WoW Forever."/></p>
+<p align="center"><img src="assets/hero-en.svg" width="760" alt="Pirson's Addons shown as a legendary item tooltip: 24 addons, 531,054 downloads on CurseForge, 8 game clients. Retail, Classic and WoW Forever."/></p>
 
 <p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-en.svg" width="100%" alt="Achievements"/></p>
 
-<p align="center"><img src="assets/achievements-en.svg" width="100%" alt="450,000 Downloads: Reach 450,000 downloads on CurseForge. Fan Favorite: Dungeon Quest Atlas: 144,650 downloads. Collector: Publish 24 addons for 8 game clients."/></p>
+<p align="center"><img src="assets/achievements-en.svg" width="100%" alt="500,000 Downloads: Reach 500,000 downloads on CurseForge. Fan Favorite: Dungeon Quest Atlas: 160,544 downloads. Collector: Publish 24 addons for 8 game clients."/></p>
 
 <p align="center"><img src="assets/header-collection-en.svg" width="100%" alt="Addon Collection"/></p>
 
@@ -88,7 +88,7 @@
 </tr>
 </table>
 
-<p align="center"><sub>Numbers refresh every Monday from CurseForge. Last update: 2026-12-21.</sub></p>
+<p align="center"><sub>Numbers refresh every Monday from CurseForge. Last update: 2026-12-28.</sub></p>
 
 <details>
 <summary><b>Source code on GitHub</b></summary>

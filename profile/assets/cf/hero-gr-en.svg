@@ -23,6 +23,9 @@
   <text x="270" y="136" style="font-size:18px; fill:#e6e6e6">Herbs, ore, treasure and fishing pools on the minimap</text>
   <text x="270" y="162" style="font-size:18px; fill:#e6e6e6">and world map, with icons.</text>
   <rect x="270" y="208" width="86" height="30" rx="15" fill="#0b0d18" stroke="#ffd100" stroke-opacity=".7"/><text x="313" y="228" text-anchor="middle" style="font-size:14px; fill:#ffd100">Forever</text>
-  <rect x="366" y="208" width="118" height="30" rx="15" fill="#0b0d18" stroke="#ffd100" stroke-opacity=".7"/><text x="425" y="228" text-anchor="middle" style="font-size:14px; fill:#ffd100">Professions</text>
+  <rect x="366" y="208" width="54" height="30" rx="15" fill="#0b0d18" stroke="#ffd100" stroke-opacity=".7"/><text x="393" y="228" text-anchor="middle" style="font-size:14px; fill:#ffd100">MoP</text>
+  <rect x="430" y="208" width="54" height="30" rx="15" fill="#0b0d18" stroke="#ffd100" stroke-opacity=".7"/><text x="457" y="228" text-anchor="middle" style="font-size:14px; fill:#ffd100">TBC</text>
+  <rect x="494" y="208" width="54" height="30" rx="15" fill="#0b0d18" stroke="#ffd100" stroke-opacity=".7"/><text x="521" y="228" text-anchor="middle" style="font-size:14px; fill:#ffd100">Era</text>
+  <rect x="558" y="208" width="118" height="30" rx="15" fill="#0b0d18" stroke="#ffd100" stroke-opacity=".7"/><text x="617" y="228" text-anchor="middle" style="font-size:14px; fill:#ffd100">Professions</text>
   <text x="808" y="276" text-anchor="end" style="font-size:12px; fill:#6b7089">Pirson's Addons</text>
 </svg>

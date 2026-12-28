@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 24 addons, 485.128 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
+<p align="center"><img src="assets/hero-es.svg" width="760" alt="Pirson's Addons como el tooltip de un objeto legendario: 24 addons, 531.054 descargas en CurseForge, 8 clientes del juego. Retail, Classic y WoW Forever."/></p>
 
 <p align="center"><a href="README.md">English</a> · <b>Español</b></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/header-achievements-es.svg" width="100%" alt="Logros"/></p>
 
-<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="450.000 descargas: Alcanza 450.000 descargas en CurseForge. El favorito del público: Dungeon Quest Atlas: 144.650 descargas. Coleccionista: Publica 24 addons para 8 clientes del juego."/></p>
+<p align="center"><img src="assets/achievements-es.svg" width="100%" alt="500.000 descargas: Alcanza 500.000 descargas en CurseForge. El favorito del público: Dungeon Quest Atlas: 160.544 descargas. Coleccionista: Publica 24 addons para 8 clientes del juego."/></p>
 
 <p align="center"><img src="assets/header-collection-es.svg" width="100%" alt="Colección de addons"/></p>
 
@@ -18,8 +18,8 @@
 <td width="50%" align="center"><img src="assets/row-hn-es.svg" width="100%" alt="HandyNotes: Dungeon &amp; Raid Locations: Entradas de mazmorras y bandas en el mapa, y niveles de zona al pasar el ratón." title="Entradas de mazmorras y bandas en el mapa, y niveles de zona al pasar el ratón."/><br/><a href="https://github.com/Pirson-s-Addons/HandyNotes_DungeonRaidLocations-Forever"><img src="assets/link-code-es.svg" width="120" alt="Código: HandyNotes: Dungeon &amp; Raid Locations"/></a> <a href="https://www.curseforge.com/wow/addons/handynotes-dungeon-raid-locations-forever"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: HandyNotes: Dungeon &amp; Raid Locations"/></a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/row-tk-es.svg" width="100%" alt="HandyNotes: Trove of the Thunder King: Cada tesoro Trove of the Thunder King en el mapa de la Isla del Trueno." title="Cada tesoro Trove of the Thunder King en el mapa de la Isla del Trueno."/><br/><a href="https://github.com/Pirson-s-Addons/HandyNotes_Trove-Thunder-King"><img src="assets/link-code-es.svg" width="120" alt="Código: HandyNotes: Trove of the Thunder King"/></a> <a href="https://www.curseforge.com/wow/addons/handynotes-trove-of-the-thunder-king"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: HandyNotes: Trove of the Thunder King"/></a></td>
-<td width="50%" align="center"><img src="assets/row-mf-es.svg" width="100%" alt="Map Fix Forever: Arregla el mapa del mundo verde en clientes no ingleses con el arte original." title="Arregla el mapa del mundo verde en clientes no ingleses con el arte original."/><br/><a href="https://github.com/Pirson-s-Addons/MapFixForever"><img src="assets/link-code-es.svg" width="120" alt="Código: Map Fix Forever"/></a> <a href="https://www.curseforge.com/wow/addons/map-fix-forever"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Map Fix Forever"/></a></td>
+<td width="50%" align="center"><img src="assets/row-tk-es.svg" width="100%" alt="HandyNotes: Trove of the Thunder King: Todos los tesoros del Rey del Trueno en el mapa de la Isla del Trueno." title="Todos los tesoros del Rey del Trueno en el mapa de la Isla del Trueno."/><br/><a href="https://github.com/Pirson-s-Addons/HandyNotes_Trove-Thunder-King"><img src="assets/link-code-es.svg" width="120" alt="Código: HandyNotes: Trove of the Thunder King"/></a> <a href="https://www.curseforge.com/wow/addons/handynotes-trove-of-the-thunder-king"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: HandyNotes: Trove of the Thunder King"/></a></td>
+<td width="50%" align="center"><img src="assets/row-mf-es.svg" width="100%" alt="Map Fix Forever: Arregla el mapa verde si no juegas en inglés, con el arte original del juego." title="Arregla el mapa verde si no juegas en inglés, con el arte original del juego."/><br/><a href="https://github.com/Pirson-s-Addons/MapFixForever"><img src="assets/link-code-es.svg" width="120" alt="Código: Map Fix Forever"/></a> <a href="https://www.curseforge.com/wow/addons/map-fix-forever"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Map Fix Forever"/></a></td>
 </tr>
 </table>
 
@@ -48,7 +48,7 @@
 <td width="50%" align="center"><img src="assets/row-er-es.svg" width="100%" alt="Emoji &amp; React: Emojis en el chat y los bocadillos, y una rueda de reacciones sobre tu personaje." title="Emojis en el chat y los bocadillos, y una rueda de reacciones sobre tu personaje."/><br/><a href="https://github.com/Pirson-s-Addons/EmojiReact"><img src="assets/link-code-es.svg" width="120" alt="Código: Emoji &amp; React"/></a> <a href="https://www.curseforge.com/wow/addons/emoji-react"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Emoji &amp; React"/></a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/row-ai-es.svg" width="100%" alt="Azeroth AI: Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego." title="Un chatbot dentro del juego para WoW Forever: pregunta sin salir del juego."/><br/><a href="https://www.curseforge.com/wow/addons/azeroth-ai"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Azeroth AI"/></a></td>
+<td width="50%" align="center"><img src="assets/row-ai-es.svg" width="100%" alt="Azeroth AI: Pregunta a un chatbot sobre WoW Forever sin salir del juego." title="Pregunta a un chatbot sobre WoW Forever sin salir del juego."/><br/><a href="https://www.curseforge.com/wow/addons/azeroth-ai"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Azeroth AI"/></a></td>
 <td width="50%" align="center"><img src="assets/row-tt-es.svg" width="100%" alt="Azeroth Tic-Tac-Toe: Juega al tres en raya contra otro jugador apostando oro, con ranking e historial." title="Juega al tres en raya contra otro jugador apostando oro, con ranking e historial."/><br/><a href="https://github.com/Pirson-s-Addons/AzerothTicTacToe"><img src="assets/link-code-es.svg" width="120" alt="Código: Azeroth Tic-Tac-Toe"/></a> <a href="https://www.curseforge.com/wow/addons/azeroth-tic-tac-toe"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Azeroth Tic-Tac-Toe"/></a></td>
 </tr>
 </table>
@@ -71,7 +71,7 @@
 <table width="100%">
 <tr>
 <td width="50%" align="center"><img src="assets/row-dr-es.svg" width="100%" alt="DR Tracker Forever: Cuánto dura el siguiente control de masas en tu objetivo, tu foco y en ti." title="Cuánto dura el siguiente control de masas en tu objetivo, tu foco y en ti."/><br/><a href="https://github.com/Pirson-s-Addons/DRTrackerForever"><img src="assets/link-code-es.svg" width="120" alt="Código: DR Tracker Forever"/></a> <a href="https://www.curseforge.com/wow/addons/dr-tracker-forever"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: DR Tracker Forever"/></a></td>
-<td width="50%" align="center"><img src="assets/row-rg-es.svg" width="100%" alt="Rotation Guide: La rotación de tu clase en WoW Forever, con guía en el libro y builds de talentos." title="La rotación de tu clase en WoW Forever, con guía en el libro y builds de talentos."/><br/><a href="https://github.com/Pirson-s-Addons/RotationGuide"><img src="assets/link-code-es.svg" width="120" alt="Código: Rotation Guide"/></a> <a href="https://www.curseforge.com/wow/addons/rotation-guide"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Rotation Guide"/></a></td>
+<td width="50%" align="center"><img src="assets/row-rg-es.svg" width="100%" alt="Rotation Guide: La rotación de tu clase en WoW Forever, con guía en tu libro de hechizos y builds." title="La rotación de tu clase en WoW Forever, con guía en tu libro de hechizos y builds."/><br/><a href="https://github.com/Pirson-s-Addons/RotationGuide"><img src="assets/link-code-es.svg" width="120" alt="Código: Rotation Guide"/></a> <a href="https://www.curseforge.com/wow/addons/rotation-guide"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Rotation Guide"/></a></td>
 </tr>
 </table>
 
@@ -83,12 +83,12 @@
 <td width="50%" align="center"><img src="assets/row-vf-es.svg" width="100%" alt="Vendor Item Filter: Filtra los objetos del vendedor por armadura, ranura, tipo de arma, joyería y más." title="Filtra los objetos del vendedor por armadura, ranura, tipo de arma, joyería y más."/><br/><a href="https://github.com/Pirson-s-Addons/VendorItemFilter"><img src="assets/link-code-es.svg" width="120" alt="Código: Vendor Item Filter"/></a> <a href="https://www.curseforge.com/wow/addons/vendor-item-filter"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Vendor Item Filter"/></a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/row-lg-es.svg" width="100%" alt="Leave Instance Group: Añade la opción que falta para salir del grupo de instancia en tu retrato." title="Añade la opción que falta para salir del grupo de instancia en tu retrato."/><br/><a href="https://github.com/Pirson-s-Addons/LeaveInstanceGroup"><img src="assets/link-code-es.svg" width="120" alt="Código: Leave Instance Group"/></a> <a href="https://www.curseforge.com/wow/addons/leave-instance-group"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Leave Instance Group"/></a></td>
-<td width="50%" align="center"><img src="assets/row-lr-es.svg" width="100%" alt="Loot-A-Rang Classic: Doble clic derecho para usar el Loot-A-Rang y despojar a distancia. Sin ranura." title="Doble clic derecho para usar el Loot-A-Rang y despojar a distancia. Sin ranura."/><br/><a href="https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic"><img src="assets/link-code-es.svg" width="120" alt="Código: Loot-A-Rang Classic"/></a> <a href="https://www.curseforge.com/wow/addons/loot-a-rang-classic"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Loot-A-Rang Classic"/></a></td>
+<td width="50%" align="center"><img src="assets/row-lg-es.svg" width="100%" alt="Leave Instance Group: Añade al menú de tu retrato la opción que falta: salir del grupo de instancia." title="Añade al menú de tu retrato la opción que falta: salir del grupo de instancia."/><br/><a href="https://github.com/Pirson-s-Addons/LeaveInstanceGroup"><img src="assets/link-code-es.svg" width="120" alt="Código: Leave Instance Group"/></a> <a href="https://www.curseforge.com/wow/addons/leave-instance-group"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Leave Instance Group"/></a></td>
+<td width="50%" align="center"><img src="assets/row-lr-es.svg" width="100%" alt="Loot-A-Rang Classic: Doble clic derecho para usar el Loot-A-Rang y despojar a distancia, sin ocupar tu barra." title="Doble clic derecho para usar el Loot-A-Rang y despojar a distancia, sin ocupar tu barra."/><br/><a href="https://github.com/Pirson-s-Addons/Loot-A-Rang-Classic"><img src="assets/link-code-es.svg" width="120" alt="Código: Loot-A-Rang Classic"/></a> <a href="https://www.curseforge.com/wow/addons/loot-a-rang-classic"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Loot-A-Rang Classic"/></a></td>
 </tr>
 </table>
 
-<p align="center"><sub>Las cifras se actualizan cada lunes desde CurseForge. Última actualización: 2026-12-21.</sub></p>
+<p align="center"><sub>Las cifras se actualizan cada lunes desde CurseForge. Última actualización: 2026-12-28.</sub></p>
 
 <details>
 <summary><b>Código fuente en GitHub</b></summary>
