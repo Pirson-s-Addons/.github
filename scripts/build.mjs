@@ -88,8 +88,8 @@ const ADDONS = [
     en: ["Your class rotation on WoW Forever, with a", "spellbook guide and talent builds."],
     es: ["La rotación de tu clase en WoW Forever, con", "guía en tu libro de hechizos y builds."] },
   { cf: 1906374, repo: "TransmogOutfitsForever", name: "Transmog Outfits Forever", abbr: "TO", cat: "ui",
-    en: ["See the saved transmog outfits of all your", "characters in 3D and change yours anywhere."],
-    es: ["Mira en 3D los atuendos de todos tus", "personajes y cámbiate donde quieras."] },
+    en: ["Your characters' transmogs in 3D: change", "yours anywhere and copy other players'."],
+    es: ["Los atuendos de tus personajes en 3D:", "cámbiate donde sea y copia los de otros."] },
 ];
 assert.equal(new Set(ADDONS.map((a) => a.cf)).size, ADDONS.length);
 
