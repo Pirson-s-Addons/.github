@@ -484,34 +484,6 @@
   "es": "Muele hierbas en un clic para Inscripción. Lista las hierbas de tus bolsas."
  },
  {
-  "abbr": "ea",
-  "name": "Move Extra Action Button",
-  "repo": "MoveExtraActionButton",
-  "url": "https://www.curseforge.com/wow/addons/move-extra-action-button",
-  "color": "#1eff00",
-  "license": 0,
-  "clients": [
-   [
-    "MoP Classic",
-    "MoP Classic"
-   ],
-   [
-    "TBC Classic",
-    "TBC Classic"
-   ]
-  ],
-  "cat": [
-   "Interface",
-   "Interfaz"
-  ],
-  "one": [
-   "Move the Extra Action Button anywhere",
-   "Mueve el botón de acción extra"
-  ],
-  "en": "Move the Extra Action Button and the alternate power bar anywhere on screen.",
-  "es": "Mueve el botón de acción extra y la barra de poder alternativo donde quieras."
- },
- {
   "abbr": "pr",
   "name": "Profession Reagents",
   "repo": "ProfessionReagents",
@@ -562,6 +534,34 @@
   ],
   "en": "Which professions use each reagent and at what skill, plus disenchant results.",
   "es": "Qué profesiones usan cada componente y en qué nivel, y qué da al desencantar."
+ },
+ {
+  "abbr": "ea",
+  "name": "Move Extra Action Button",
+  "repo": "MoveExtraActionButton",
+  "url": "https://www.curseforge.com/wow/addons/move-extra-action-button",
+  "color": "#1eff00",
+  "license": 0,
+  "clients": [
+   [
+    "MoP Classic",
+    "MoP Classic"
+   ],
+   [
+    "TBC Classic",
+    "TBC Classic"
+   ]
+  ],
+  "cat": [
+   "Interface",
+   "Interfaz"
+  ],
+  "one": [
+   "Move the Extra Action Button anywhere",
+   "Mueve el botón de acción extra"
+  ],
+  "en": "Move the Extra Action Button and the alternate power bar anywhere on screen.",
+  "es": "Mueve el botón de acción extra y la barra de poder alternativo donde quieras."
  },
  {
   "abbr": "ai",
