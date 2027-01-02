@@ -1,7 +1,7 @@
 {
   "addons": {
     "1308020": {
-      "downloads": 12117,
+      "downloads": 12118,
       "url": "https://www.curseforge.com/wow/addons/remove-questie",
       "version": "1.20",
       "clients": [
@@ -65,9 +65,9 @@
       ]
     },
     "1431567": {
-      "downloads": 113601,
+      "downloads": 113664,
       "url": "https://www.curseforge.com/wow/addons/wow-translator",
-      "version": "2.22",
+      "version": "2.23",
       "clients": [
         "retail",
         "forever",
@@ -120,7 +120,7 @@
       ]
     },
     "1701053": {
-      "downloads": 27815,
+      "downloads": 27823,
       "url": "https://www.curseforge.com/wow/addons/seal-timers-forever",
       "version": "1.17",
       "clients": [
@@ -136,7 +136,7 @@
       ]
     },
     "1713716": {
-      "downloads": 164242,
+      "downloads": 164309,
       "url": "https://www.curseforge.com/wow/addons/dungeon-quest-atlas",
       "version": "5.01",
       "clients": [
@@ -144,7 +144,7 @@
       ]
     },
     "1729936": {
-      "downloads": 1432,
+      "downloads": 1434,
       "url": "https://www.curseforge.com/wow/addons/emoji-react",
       "version": "1.14",
       "clients": [
@@ -152,7 +152,7 @@
       ]
     },
     "1743547": {
-      "downloads": 94610,
+      "downloads": 94631,
       "url": "https://www.curseforge.com/wow/addons/handynotes-dungeon-raid-locations-forever",
       "version": "1.11",
       "clients": [
@@ -160,7 +160,7 @@
       ]
     },
     "1744981": {
-      "downloads": 5856,
+      "downloads": 5862,
       "url": "https://www.curseforge.com/wow/addons/dr-tracker-forever",
       "version": "1.06",
       "clients": [
@@ -179,7 +179,7 @@
       ]
     },
     "1788942": {
-      "downloads": 178,
+      "downloads": 179,
       "url": "https://www.curseforge.com/wow/addons/chocolate-xp-bar",
       "version": "1.03",
       "clients": [
@@ -194,7 +194,7 @@
       ]
     },
     "1796245": {
-      "downloads": 496,
+      "downloads": 497,
       "url": "https://www.curseforge.com/wow/addons/azeroth-ai",
       "version": "1.10",
       "clients": [
@@ -202,7 +202,7 @@
       ]
     },
     "1806190": {
-      "downloads": 3207,
+      "downloads": 3211,
       "url": "https://www.curseforge.com/wow/addons/rotation-guide",
       "version": "1.13",
       "clients": [
@@ -210,7 +210,7 @@
       ]
     },
     "1831424": {
-      "downloads": 784,
+      "downloads": 785,
       "url": "https://www.curseforge.com/wow/addons/profession-reagents",
       "version": "1.05",
       "clients": [
@@ -227,7 +227,7 @@
     "1906374": {
       "downloads": 24,
       "url": "https://www.curseforge.com/wow/addons/transmog-outfits-forever",
-      "version": "1.01",
+      "version": "1.02",
       "clients": [
         "forever"
       ]
