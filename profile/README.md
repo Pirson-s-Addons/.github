@@ -57,7 +57,7 @@
 
 <table width="100%">
 <tr>
-<td width="50%" align="center"><img src="assets/row-gr-en.svg" width="100%" alt="Gather Radar: Herbs, ore, treasure and fishing pools on the minimap and world map, with icons." title="Herbs, ore, treasure and fishing pools on the minimap and world map, with icons."/><br/><a href="https://github.com/Pirson-s-Addons/GatherRadar"><img src="assets/link-code-en.svg" width="120" alt="Code: Gather Radar"/></a> <a href="https://www.curseforge.com/wow/addons/gather-radar"><img src="assets/link-curseforge-en.svg" width="120" alt="CurseForge: Gather Radar"/></a></td>
+<td width="50%" align="center"><img src="assets/row-gr-en.svg" width="100%" alt="Gather Radar: Herbs, ore, treasure and fishing pools on your maps, with farming routes to follow." title="Herbs, ore, treasure and fishing pools on your maps, with farming routes to follow."/><br/><a href="https://github.com/Pirson-s-Addons/GatherRadar"><img src="assets/link-code-en.svg" width="120" alt="Code: Gather Radar"/></a> <a href="https://www.curseforge.com/wow/addons/gather-radar"><img src="assets/link-curseforge-en.svg" width="120" alt="CurseForge: Gather Radar"/></a></td>
 <td width="50%" align="center"><img src="assets/row-ph-en.svg" width="100%" alt="Prospect Helper: Prospect ores in one click for Jewelcrafting. Lists the ores in your bags." title="Prospect ores in one click for Jewelcrafting. Lists the ores in your bags."/><br/><a href="https://github.com/Pirson-s-Addons/ProspectHelper"><img src="assets/link-code-en.svg" width="120" alt="Code: Prospect Helper"/></a> <a href="https://www.curseforge.com/wow/addons/prospect-helper"><img src="assets/link-curseforge-en.svg" width="120" alt="CurseForge: Prospect Helper"/></a></td>
 </tr>
 <tr>

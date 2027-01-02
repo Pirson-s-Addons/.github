@@ -57,7 +57,7 @@
 
 <table width="100%">
 <tr>
-<td width="50%" align="center"><img src="assets/row-gr-es.svg" width="100%" alt="Gather Radar: Hierbas, minerales, tesoros y bancos de peces en el minimapa y el mapa del mundo." title="Hierbas, minerales, tesoros y bancos de peces en el minimapa y el mapa del mundo."/><br/><a href="https://github.com/Pirson-s-Addons/GatherRadar"><img src="assets/link-code-es.svg" width="120" alt="Código: Gather Radar"/></a> <a href="https://www.curseforge.com/wow/addons/gather-radar"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Gather Radar"/></a></td>
+<td width="50%" align="center"><img src="assets/row-gr-es.svg" width="100%" alt="Gather Radar: Hierbas, minerales, tesoros y bancos de peces en tus mapas, con rutas para seguir." title="Hierbas, minerales, tesoros y bancos de peces en tus mapas, con rutas para seguir."/><br/><a href="https://github.com/Pirson-s-Addons/GatherRadar"><img src="assets/link-code-es.svg" width="120" alt="Código: Gather Radar"/></a> <a href="https://www.curseforge.com/wow/addons/gather-radar"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Gather Radar"/></a></td>
 <td width="50%" align="center"><img src="assets/row-ph-es.svg" width="100%" alt="Prospect Helper: Prospecta minerales en un clic para Joyería. Lista los minerales de tus bolsas." title="Prospecta minerales en un clic para Joyería. Lista los minerales de tus bolsas."/><br/><a href="https://github.com/Pirson-s-Addons/ProspectHelper"><img src="assets/link-code-es.svg" width="120" alt="Código: Prospect Helper"/></a> <a href="https://www.curseforge.com/wow/addons/prospect-helper"><img src="assets/link-curseforge-es.svg" width="120" alt="CurseForge: Prospect Helper"/></a></td>
 </tr>
 <tr>
